@@ -106792,5 +106792,23 @@
     "link": "https://www.tvoost.be/nieuws/fietsster-komt-om-het-leven-bij-verkeersongeval-met-vrachtwagen-in-wetteren-216182",
     "auto_detected": true,
     "review_status": "pending"
+  },
+  {
+    "date": "2026-11-29",
+    "magnitude": 1,
+    "title": "Meisje (14) zwaargewond na aanrijding met andere fietser in Leuven",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2025/09/14/89c5e550-73d7-4d32-8ac7-da4f9d04f124.jpg",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-11-29",
+    "magnitude": 1,
+    "title": "Familie en defensieminister Francken onthullen gedenksteen voor Belgische militair Danfo (22), jaar na dodelijke oefening in Litouwen",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/binnenland/familie-en-defensieminister-francken-onthullen-gedenksteen-voor-belgische-militair-danfo-22-jaar-na-dodelijke-oefening-in-litouwen~a6a63fbb/",
+    "auto_detected": true,
+    "review_status": "pending"
   }
 ]

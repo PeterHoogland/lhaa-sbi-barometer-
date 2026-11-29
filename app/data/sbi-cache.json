@@ -1,21 +1,21 @@
 {
   "I-D1-004": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:11:40.336100",
+    "fetched_at": "2026-11-29T13:59:46.102034",
     "observation_date": "2026-11-29",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
-    "value": 1.1985
+    "value": 1.2057
   },
   "I-D1-009": {
     "date": "2026-11-28",
-    "fetched_at": "2026-11-29T13:11:43.157819",
+    "fetched_at": "2026-11-29T13:59:49.252766",
     "observation_date": "2026-11-28",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
     "value": 19.9
   },
   "I-D1-010": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:11:43.876183",
+    "fetched_at": "2026-11-29T13:59:49.814220",
     "observation_date": "2026-11-29",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
@@ -29,10 +29,10 @@
   },
   "I-D2-001-rt": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:19:33.251814",
+    "fetched_at": "2026-11-29T14:05:17.564602",
     "observation_date": "2026-11-29",
-    "source": "Verkeerscentrum DATEX II v3 — 7 files, 7.29 km totale filelengte (langste 1.98 km), snapshot 2026-11-29",
-    "value": 7.29
+    "source": "Verkeerscentrum DATEX II v3 — 7 files, 10.93 km totale filelengte (langste 3.64 km), snapshot 2026-11-29",
+    "value": 10.93
   },
   "I-D2-009": {
     "date": "2026-11-22",
@@ -43,101 +43,101 @@
   },
   "I-D2-009S": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:18:39.637832",
+    "fetched_at": "2026-11-29T14:04:20.602985",
     "observation_date": "2026-11-29",
-    "source": "iRail API (NMBS/SNCB-verstoringen, 2 ongepland)",
-    "value": 2.0
+    "source": "iRail API (NMBS/SNCB-verstoringen, 3 ongepland)",
+    "value": 3.0
   },
   "I-D2-delijn": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:19:35.791798",
+    "fetched_at": "2026-11-29T14:05:19.813706",
     "observation_date": "2026-11-29",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 257 vertraagd (≥3min), 7 service-alerts (Vlaanderen)",
-    "value": 257.0
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 254 vertraagd (≥3min), 8 service-alerts (Vlaanderen)",
+    "value": 254.0
   },
   "I-D2-stib": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:19:34.281524",
+    "fetched_at": "2026-11-29T14:05:18.381555",
     "observation_date": "2026-11-29",
-    "source": "STIB/MIVB TravellersInformation (Brussel, 337 actieve items; CC BY 4.0)",
-    "value": 337.0
+    "source": "STIB/MIVB TravellersInformation (Brussel, 338 actieve items; CC BY 4.0)",
+    "value": 338.0
   },
   "I-D3-001": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:11:46.982641",
+    "fetched_at": "2026-11-29T13:59:52.576719",
     "observation_date": "2026-10",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.2
   },
   "I-D3-002": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:11:47.910003",
+    "fetched_at": "2026-11-29T13:59:53.785954",
     "observation_date": "2026-11-29",
     "source": "Energy-Charts (Fraunhofer ISE, BE day-ahead)",
     "value": 198.96152173913043
   },
   "I-D3-003": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:11:49.400622",
+    "fetched_at": "2026-11-29T13:59:54.704815",
     "observation_date": "2026-09",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.10pp, ~4999 werkzoekenden, proxy voor ontslagen)",
     "value": 8.5173931714189
   },
   "I-D3-003S": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:19:31.347376",
+    "fetched_at": "2026-11-29T14:05:15.683486",
     "observation_date": "2026-11-29",
-    "source": "Ontslag-radar: 11 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
-    "value": 11.0
+    "source": "Ontslag-radar: 10 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
+    "value": 10.0
   },
   "I-D3-005": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:11:50.837495",
+    "fetched_at": "2026-11-29T13:59:55.302411",
     "observation_date": "2026-09",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.0
   },
   "I-D3-006": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:11:52.864181",
+    "fetched_at": "2026-11-29T13:59:55.997504",
     "observation_date": "2026-09",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.76
   },
   "I-D3-007": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:11:54.529463",
+    "fetched_at": "2026-11-29T13:59:57.783305",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:11:53.982410",
+    "fetched_at": "2026-11-29T13:59:57.234899",
     "observation_date": "2026-11-29",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
     "value": 1.008300890082255
   },
   "I-D5-001": {
-    "date": "2026-11-28",
-    "fetched_at": "2026-11-28T12:53:40.155389",
-    "observation_date": "2026-11-28",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1019/1072 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.05 / midden +0.13 / ouder +0.21. Negatiefste headlines: «Oana Lungescu, voormalige NAVO-woordvoerder en defensieanalist: ‘Het risico op een ramp met veel slachtoffers door Russi · Explosion dans une école en Afghanistan : sept morts et 97 blessés Les circonstances des faits restent encore à élucider · KMI waarschuwt voor gladheid: komende nacht code geel in Brussel Het KMI heeft donderdag code geel afgekondigd voor glad»; emotie-profiel headlines (matches/100 woorden): woede 0.10 / angst 0.12 / verdriet 0.14 / walging 0.02 (dominant: verdriet)",
-    "value": 1.3538
+    "date": "2026-11-29",
+    "fetched_at": "2026-11-29T14:01:21.764901",
+    "observation_date": "2026-11-29",
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1032/1077 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.22 / midden +0.21 / ouder +0.21. Negatiefste headlines: «Doden bij Russische aanvallen in Oekraïne, Rusland meldt grootschalige Oekraïense droneaanval · Explosion dans une école en Afghanistan : sept morts et 97 blessés Les circonstances des faits restent encore à élucider · KMI waarschuwt voor gladheid: komende nacht code geel in Brussel Het KMI heeft donderdag code geel afgekondigd voor glad»; emotie-profiel headlines (matches/100 woorden): woede 0.09 / angst 0.13 / verdriet 0.14 / walging 0.01 (dominant: verdriet)",
+    "value": 0.8675
   },
   "I-D5-002": {
     "date": "2026-11-28",
-    "fetched_at": "2026-11-29T13:15:04.188508",
+    "fetched_at": "2026-11-29T14:01:22.829822",
     "observation_date": "2026-11-28",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
     "value": 25.643
   },
   "I-D5-003": {
-    "date": "2026-11-28",
-    "fetched_at": "2026-11-28T14:03:12.818089",
-    "observation_date": "2026-11-28",
-    "source": "GDELT DOC v2 timelinevol — intensiteit zware negatieve gebeurtenissen (oorlog/geweld/ramp/terreur, sourcecountry:BE, 3d-venster); 34 RSS-kandidaten naar pending voor menselijke review",
-    "value": 0.053067
+    "date": "2026-11-29",
+    "fetched_at": "2026-11-29T14:03:32.531362",
+    "observation_date": "2026-11-29",
+    "source": "GDELT DOC v2 timelinevol — intensiteit zware negatieve gebeurtenissen (oorlog/geweld/ramp/terreur, sourcecountry:BE, 3d-venster); 29 RSS-kandidaten naar pending voor menselijke review",
+    "value": 0.076767
   },
   "I-D5-006S": {
     "date": "2026-11-17",
@@ -148,16 +148,16 @@
   },
   "I-D5-mastodon": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:18:41.407989",
+    "fetched_at": "2026-11-29T14:04:22.370145",
     "observation_date": "2026-11-29",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 40 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
     "value": -0.0896657776550033
   },
   "I-D5-trends": {
     "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:19:31.839639",
+    "fetched_at": "2026-11-29T14:05:16.114963",
     "observation_date": "2026-11-29",
-    "source": "Google Trends trending RSS (geo=BE) — 1/10 trends stress-relevant, aandeel zoekvolume 0.01 (stress-trends: brand ardooie)",
-    "value": 0.0145
+    "source": "Google Trends trending RSS (geo=BE) — 1/10 trends stress-relevant, aandeel zoekvolume 0.03 (stress-trends: alken)",
+    "value": 0.0263
   }
 }
