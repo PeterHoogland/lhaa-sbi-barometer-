@@ -1,22 +1,22 @@
 {
   "I-D1-004": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:59:46.102034",
-    "observation_date": "2026-11-29",
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:11:48.576508",
+    "observation_date": "2026-11-30",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
-    "value": 1.2057
+    "value": 1.1414
   },
   "I-D1-009": {
-    "date": "2026-11-28",
-    "fetched_at": "2026-11-29T13:59:49.252766",
-    "observation_date": "2026-11-28",
+    "date": "2026-11-29",
+    "fetched_at": "2026-11-30T15:11:51.440182",
+    "observation_date": "2026-11-29",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
-    "value": 19.9
+    "value": 18.83
   },
   "I-D1-010": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:59:49.814220",
-    "observation_date": "2026-11-29",
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:11:51.858911",
+    "observation_date": "2026-11-30",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
   },
@@ -28,11 +28,11 @@
     "value": 164.0
   },
   "I-D2-001-rt": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T14:05:17.564602",
-    "observation_date": "2026-11-29",
-    "source": "Verkeerscentrum DATEX II v3 — 7 files, 10.93 km totale filelengte (langste 3.64 km), snapshot 2026-11-29",
-    "value": 10.93
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:18:55.178662",
+    "observation_date": "2026-11-30",
+    "source": "Verkeerscentrum DATEX II v3 — 37 files, 100.93 km totale filelengte (langste 14.07 km), snapshot 2026-11-30",
+    "value": 100.93
   },
   "I-D2-009": {
     "date": "2026-11-22",
@@ -42,81 +42,81 @@
     "value": 5.871474803513643
   },
   "I-D2-009S": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T14:04:20.602985",
-    "observation_date": "2026-11-29",
-    "source": "iRail API (NMBS/SNCB-verstoringen, 3 ongepland)",
-    "value": 3.0
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:17:53.514633",
+    "observation_date": "2026-11-30",
+    "source": "iRail API (NMBS/SNCB-verstoringen, 0 ongepland)",
+    "value": 0.0
   },
   "I-D2-delijn": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T14:05:19.813706",
-    "observation_date": "2026-11-29",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 254 vertraagd (≥3min), 8 service-alerts (Vlaanderen)",
-    "value": 254.0
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:18:57.473629",
+    "observation_date": "2026-11-30",
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 1295 vertraagd (≥3min), 15 service-alerts (Vlaanderen)",
+    "value": 1295.0
   },
   "I-D2-stib": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T14:05:18.381555",
-    "observation_date": "2026-11-29",
-    "source": "STIB/MIVB TravellersInformation (Brussel, 338 actieve items; CC BY 4.0)",
-    "value": 338.0
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:18:55.723488",
+    "observation_date": "2026-11-30",
+    "source": "STIB/MIVB TravellersInformation (Brussel, 303 actieve items; CC BY 4.0)",
+    "value": 303.0
   },
   "I-D3-001": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:59:52.576719",
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:11:53.721517",
     "observation_date": "2026-10",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.2
   },
   "I-D3-002": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:59:53.785954",
-    "observation_date": "2026-11-29",
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:11:54.831374",
+    "observation_date": "2026-11-30",
     "source": "Energy-Charts (Fraunhofer ISE, BE day-ahead)",
-    "value": 198.96152173913043
+    "value": 219.82130434782601
   },
   "I-D3-003": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:59:54.704815",
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:11:55.900704",
     "observation_date": "2026-09",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.10pp, ~4999 werkzoekenden, proxy voor ontslagen)",
     "value": 8.5173931714189
   },
   "I-D3-003S": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T14:05:15.683486",
-    "observation_date": "2026-11-29",
-    "source": "Ontslag-radar: 10 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
-    "value": 10.0
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:18:53.817030",
+    "observation_date": "2026-11-30",
+    "source": "Ontslag-radar: 7 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
+    "value": 7.0
   },
   "I-D3-005": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:59:55.302411",
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:11:57.978215",
     "observation_date": "2026-09",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.0
   },
   "I-D3-006": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:59:55.997504",
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:12:02.645556",
     "observation_date": "2026-09",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.76
   },
   "I-D3-007": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:59:57.783305",
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:12:04.507574",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T13:59:57.234899",
-    "observation_date": "2026-11-29",
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:12:04.187433",
+    "observation_date": "2026-11-30",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
-    "value": 1.008300890082255
+    "value": 1.0349345570693032
   },
   "I-D5-001": {
     "date": "2026-11-29",
@@ -126,18 +126,18 @@
     "value": 0.8675
   },
   "I-D5-002": {
-    "date": "2026-11-28",
-    "fetched_at": "2026-11-29T14:01:22.829822",
-    "observation_date": "2026-11-28",
+    "date": "2026-11-29",
+    "fetched_at": "2026-11-30T15:14:05.886386",
+    "observation_date": "2026-11-29",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
-    "value": 25.643
+    "value": 26.404
   },
   "I-D5-003": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T14:03:32.531362",
-    "observation_date": "2026-11-29",
-    "source": "GDELT DOC v2 timelinevol — intensiteit zware negatieve gebeurtenissen (oorlog/geweld/ramp/terreur, sourcecountry:BE, 3d-venster); 29 RSS-kandidaten naar pending voor menselijke review",
-    "value": 0.076767
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:17:07.489097",
+    "observation_date": "2026-11-30",
+    "source": "GDELT DOC v2 timelinevol — intensiteit zware negatieve gebeurtenissen (oorlog/geweld/ramp/terreur, sourcecountry:BE, 3d-venster); 21 RSS-kandidaten naar pending voor menselijke review",
+    "value": 0.0683
   },
   "I-D5-006S": {
     "date": "2026-11-17",
@@ -147,17 +147,17 @@
     "value": 0.34032246731679267
   },
   "I-D5-mastodon": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T14:04:22.370145",
-    "observation_date": "2026-11-29",
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:17:55.067294",
+    "observation_date": "2026-11-30",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 40 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
-    "value": -0.0896657776550033
+    "value": 0.2733976295260509
   },
   "I-D5-trends": {
-    "date": "2026-11-29",
-    "fetched_at": "2026-11-29T14:05:16.114963",
-    "observation_date": "2026-11-29",
-    "source": "Google Trends trending RSS (geo=BE) — 1/10 trends stress-relevant, aandeel zoekvolume 0.03 (stress-trends: alken)",
-    "value": 0.0263
+    "date": "2026-11-30",
+    "fetched_at": "2026-11-30T15:18:54.184920",
+    "observation_date": "2026-11-30",
+    "source": "Google Trends trending RSS (geo=BE) — 1/10 trends stress-relevant, aandeel zoekvolume 0.03 (stress-trends: loonindexering)",
+    "value": 0.0256
   }
 }
