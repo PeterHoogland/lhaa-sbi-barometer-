@@ -107863,5 +107863,32 @@
     "link": "https://www.tvoost.be/nieuws/in-totaal-142-gemeenten-getroffen-door-hacking-bij-recyclageparken-maar-wat-is-de-impact-216312",
     "auto_detected": true,
     "review_status": "pending"
+  },
+  {
+    "date": "2026-12-04",
+    "magnitude": 1,
+    "title": "Aantal slachtoffers na bombardementen op Kiev en omgeving loopt op tot 6 doden en 53 gewonden",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/buitenland/aantal-slachtoffers-na-bombardementen-op-kiev-en-omgeving-loopt-op-tot-6-doden-en-53-gewonden~a93df6b5/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-04",
+    "magnitude": 1,
+    "title": "Nieuwe tegenvaller voor OpenAI: ‘Groei is stilgevallen’",
+    "source": "De Tijd",
+    "link": "https://www.tijd.be/r/t/1/id/10708173",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-04",
+    "magnitude": 1,
+    "title": "EERSTE PROVINCIALE. Speler betrokken bij verkeersongeval, tien ploegmaats afwezig en wie wordt herfstkampioen?",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/sport/sportregio/eerste-provinciale.-speler-betrokken-bij-verkeersongeval-tien-ploegmaats-afwezig-en-wie-wordt-herfstkampioen/165532419.html",
+    "auto_detected": true,
+    "review_status": "pending"
   }
 ]
