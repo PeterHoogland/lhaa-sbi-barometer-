@@ -1,21 +1,21 @@
 {
   "I-D1-004": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:11:12.272110",
+    "fetched_at": "2026-12-05T14:04:50.770137",
     "observation_date": "2026-12-05",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
     "value": 0.822
   },
   "I-D1-009": {
     "date": "2026-12-04",
-    "fetched_at": "2026-12-05T13:11:15.881826",
+    "fetched_at": "2026-12-05T14:04:55.077450",
     "observation_date": "2026-12-04",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
     "value": 17.85
   },
   "I-D1-010": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:11:16.385089",
+    "fetched_at": "2026-12-05T14:04:55.685166",
     "observation_date": "2026-12-05",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
@@ -29,10 +29,10 @@
   },
   "I-D2-001-rt": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:16:08.288641",
+    "fetched_at": "2026-12-05T14:11:33.739169",
     "observation_date": "2026-12-05",
-    "source": "Verkeerscentrum DATEX II v3 — 4 files, 6.19 km totale filelengte (langste 2.86 km), snapshot 2026-12-05",
-    "value": 6.19
+    "source": "Verkeerscentrum DATEX II v3 — 3 files, 4.49 km totale filelengte (langste 3.2 km), snapshot 2026-12-05",
+    "value": 4.49
   },
   "I-D2-009": {
     "date": "2026-11-22",
@@ -43,91 +43,91 @@
   },
   "I-D2-009S": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:15:08.174508",
+    "fetched_at": "2026-12-05T14:10:33.195550",
     "observation_date": "2026-12-05",
-    "source": "iRail API (NMBS/SNCB-verstoringen, 3 ongepland)",
-    "value": 3.0
+    "source": "iRail API (NMBS/SNCB-verstoringen, 2 ongepland)",
+    "value": 2.0
   },
   "I-D2-delijn": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:16:10.492933",
+    "fetched_at": "2026-12-05T14:11:36.482369",
     "observation_date": "2026-12-05",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 492 vertraagd (≥3min), 11 service-alerts (Vlaanderen)",
-    "value": 492.0
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 503 vertraagd (≥3min), 11 service-alerts (Vlaanderen)",
+    "value": 503.0
   },
   "I-D2-stib": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:16:09.026358",
+    "fetched_at": "2026-12-05T14:11:34.919371",
     "observation_date": "2026-12-05",
     "source": "STIB/MIVB TravellersInformation (Brussel, 280 actieve items; CC BY 4.0)",
     "value": 280.0
   },
   "I-D3-001": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:11:18.600015",
+    "fetched_at": "2026-12-05T14:04:58.947863",
     "observation_date": "2026-11",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.1
   },
   "I-D3-002": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:11:19.917216",
+    "fetched_at": "2026-12-05T14:05:00.783476",
     "observation_date": "2026-12-05",
     "source": "Energy-Charts (Fraunhofer ISE, BE day-ahead)",
     "value": 266.2808695652173
   },
   "I-D3-003": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:11:38.062502",
+    "fetched_at": "2026-12-05T14:05:05.104840",
     "observation_date": "2026-10",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.00pp, ~0 werkzoekenden, proxy voor ontslagen)",
     "value": 0.0
   },
   "I-D3-003S": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:16:06.490968",
+    "fetched_at": "2026-12-05T14:11:32.342750",
     "observation_date": "2026-12-05",
     "source": "Ontslag-radar: 5 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
     "value": 5.0
   },
   "I-D3-005": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:11:44.045083",
+    "fetched_at": "2026-12-05T14:05:11.850799",
     "observation_date": "2026-10",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.6
   },
   "I-D3-006": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:11:46.521089",
+    "fetched_at": "2026-12-05T14:05:15.173617",
     "observation_date": "2026-10",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.87
   },
   "I-D3-007": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:11:48.100860",
+    "fetched_at": "2026-12-05T14:05:16.972527",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:11:47.706371",
+    "fetched_at": "2026-12-05T14:05:16.413505",
     "observation_date": "2026-12-05",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
     "value": 0.9831720450087084
   },
   "I-D5-001": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:13:06.516653",
+    "fetched_at": "2026-12-05T14:06:57.485905",
     "observation_date": "2026-12-05",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1019/1083 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.21 / midden +0.20 / ouder +0.24. Negatiefste headlines: «2 doden en 17 gewonden bij Russische raketaanval op Kiev · Accident dans le Brabant Wallon: un motard grièvement blessé après une collision avec une voiture à Ittre Une collision  · Live -Rusland raakt Oekraïens schip met wapens op Zwarte Zee • Zeker twee doden en 17 gewonden bij aanvallen op Kiev»; emotie-profiel headlines (matches/100 woorden): woede 0.09 / angst 0.17 / verdriet 0.15 / walging 0.03 (dominant: angst)",
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1022/1085 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.22 / midden +0.21 / ouder +0.27. Negatiefste headlines: «2 doden en 17 gewonden bij Russische raketaanval op Kiev · Accident dans le Brabant Wallon: un motard grièvement blessé après une collision avec une voiture à Ittre Une collision  · Al 1,6 miljoen doden en gewonden aan Russische zijde sinds start invasie Oekraïne, zegt Britse inlichtingendienst Volg a»; emotie-profiel headlines (matches/100 woorden): woede 0.09 / angst 0.17 / verdriet 0.14 / walging 0.03 (dominant: angst)",
     "value": 0.6398
   },
   "I-D5-002": {
     "date": "2026-12-04",
-    "fetched_at": "2026-12-05T13:13:07.102569",
+    "fetched_at": "2026-12-05T14:06:58.413441",
     "observation_date": "2026-12-04",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
     "value": 27.694
@@ -148,14 +148,14 @@
   },
   "I-D5-mastodon": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:15:10.342944",
+    "fetched_at": "2026-12-05T14:10:34.840063",
     "observation_date": "2026-12-05",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 40 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
     "value": 0.14786204610985326
   },
   "I-D5-trends": {
     "date": "2026-12-05",
-    "fetched_at": "2026-12-05T13:16:07.044640",
+    "fetched_at": "2026-12-05T14:11:32.637121",
     "observation_date": "2026-12-05",
     "source": "Google Trends trending RSS (geo=BE) — 0/10 trends stress-relevant, aandeel zoekvolume 0.00 (stress-trends: geen)",
     "value": 0.0
