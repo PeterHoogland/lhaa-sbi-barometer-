@@ -1,22 +1,22 @@
 {
   "I-D1-004": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:49:31.968390",
-    "observation_date": "2026-12-04",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:11:12.272110",
+    "observation_date": "2026-12-05",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
-    "value": 1.3505
+    "value": 0.822
   },
   "I-D1-009": {
-    "date": "2026-12-03",
-    "fetched_at": "2026-12-04T18:49:36.691475",
-    "observation_date": "2026-12-03",
+    "date": "2026-12-04",
+    "fetched_at": "2026-12-05T13:11:15.881826",
+    "observation_date": "2026-12-04",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
-    "value": 16.57
+    "value": 17.85
   },
   "I-D1-010": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:49:37.375551",
-    "observation_date": "2026-12-04",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:11:16.385089",
+    "observation_date": "2026-12-05",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
   },
@@ -28,11 +28,11 @@
     "value": 164.0
   },
   "I-D2-001-rt": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:56:29.619062",
-    "observation_date": "2026-12-04",
-    "source": "Verkeerscentrum DATEX II v3 — 3 files, 14.04 km totale filelengte (langste 7.08 km), snapshot 2026-12-04",
-    "value": 14.04
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:16:08.288641",
+    "observation_date": "2026-12-05",
+    "source": "Verkeerscentrum DATEX II v3 — 4 files, 6.19 km totale filelengte (langste 2.86 km), snapshot 2026-12-05",
+    "value": 6.19
   },
   "I-D2-009": {
     "date": "2026-11-22",
@@ -42,102 +42,102 @@
     "value": 5.871474803513643
   },
   "I-D2-009S": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:55:28.100411",
-    "observation_date": "2026-12-04",
-    "source": "iRail API (NMBS/SNCB-verstoringen, 0 ongepland)",
-    "value": 0.0
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:15:08.174508",
+    "observation_date": "2026-12-05",
+    "source": "iRail API (NMBS/SNCB-verstoringen, 3 ongepland)",
+    "value": 3.0
   },
   "I-D2-delijn": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:56:32.387005",
-    "observation_date": "2026-12-04",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 385 vertraagd (≥3min), 13 service-alerts (Vlaanderen)",
-    "value": 385.0
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:16:10.492933",
+    "observation_date": "2026-12-05",
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 492 vertraagd (≥3min), 11 service-alerts (Vlaanderen)",
+    "value": 492.0
   },
   "I-D2-stib": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:56:30.591931",
-    "observation_date": "2026-12-04",
-    "source": "STIB/MIVB TravellersInformation (Brussel, 286 actieve items; CC BY 4.0)",
-    "value": 286.0
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:16:09.026358",
+    "observation_date": "2026-12-05",
+    "source": "STIB/MIVB TravellersInformation (Brussel, 280 actieve items; CC BY 4.0)",
+    "value": 280.0
   },
   "I-D3-001": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:49:40.015257",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:11:18.600015",
     "observation_date": "2026-11",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.1
   },
   "I-D3-002": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:49:41.131342",
-    "observation_date": "2026-12-04",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:11:19.917216",
+    "observation_date": "2026-12-05",
     "source": "Energy-Charts (Fraunhofer ISE, BE day-ahead)",
-    "value": 454.818804347826
+    "value": 266.2808695652173
   },
   "I-D3-003": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:49:43.222985",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:11:38.062502",
     "observation_date": "2026-10",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.00pp, ~0 werkzoekenden, proxy voor ontslagen)",
     "value": 0.0
   },
   "I-D3-003S": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:56:27.981920",
-    "observation_date": "2026-12-04",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:16:06.490968",
+    "observation_date": "2026-12-05",
     "source": "Ontslag-radar: 5 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
     "value": 5.0
   },
   "I-D3-005": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:49:45.853887",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:11:44.045083",
     "observation_date": "2026-10",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.6
   },
   "I-D3-006": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:49:47.978899",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:11:46.521089",
     "observation_date": "2026-10",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.87
   },
   "I-D3-007": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:49:50.028602",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:11:48.100860",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:49:49.508398",
-    "observation_date": "2026-12-04",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:11:47.706371",
+    "observation_date": "2026-12-05",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
-    "value": 0.9853703365648319
+    "value": 0.9831720450087084
   },
   "I-D5-001": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T08:30:39.971439",
-    "observation_date": "2026-12-04",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1012/1076 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.20 / midden +0.20 / ouder +0.21. Negatiefste headlines: «Aantal slachtoffers na bombardementen op Kiev en omgeving loopt op tot 6 doden en 53 gewonden Volg alle ontwikkelingen o · Arbeider gewond bij brand in Sint-Joost-ten-Node In Sint-Joost-ten-Node is dinsdagmiddag een arbeider gewond geraakt bij · Bruxelles : alerte à la bombe à Rogier, la station de métro rouverte La station Rogier, à Bruxelles a été brièvement fer»; emotie-profiel headlines (matches/100 woorden): woede 0.06 / angst 0.14 / verdriet 0.14 / walging 0.02 (dominant: angst)",
-    "value": 1.2312
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:13:06.516653",
+    "observation_date": "2026-12-05",
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1019/1083 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.21 / midden +0.20 / ouder +0.24. Negatiefste headlines: «2 doden en 17 gewonden bij Russische raketaanval op Kiev · Accident dans le Brabant Wallon: un motard grièvement blessé après une collision avec une voiture à Ittre Une collision  · Live -Rusland raakt Oekraïens schip met wapens op Zwarte Zee • Zeker twee doden en 17 gewonden bij aanvallen op Kiev»; emotie-profiel headlines (matches/100 woorden): woede 0.09 / angst 0.17 / verdriet 0.15 / walging 0.03 (dominant: angst)",
+    "value": 0.6398
   },
   "I-D5-002": {
-    "date": "2026-12-03",
-    "fetched_at": "2026-12-04T18:51:53.948460",
-    "observation_date": "2026-12-03",
+    "date": "2026-12-04",
+    "fetched_at": "2026-12-05T13:13:07.102569",
+    "observation_date": "2026-12-04",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
-    "value": 28.084
+    "value": 27.694
   },
   "I-D5-003": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T14:05:15.238455",
-    "observation_date": "2026-12-04",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:14:21.293731",
+    "observation_date": "2026-12-05",
     "source": "GDELT DOC v2 timelinevol — intensiteit zware negatieve gebeurtenissen (oorlog/geweld/ramp/terreur, sourcecountry:BE, 3d-venster); 22 RSS-kandidaten naar pending voor menselijke review",
-    "value": 0.0542
+    "value": 0.0354
   },
   "I-D5-006S": {
     "date": "2026-11-17",
@@ -147,17 +147,17 @@
     "value": 0.34032246731679267
   },
   "I-D5-mastodon": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:55:29.754671",
-    "observation_date": "2026-12-04",
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:15:10.342944",
+    "observation_date": "2026-12-05",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 40 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
-    "value": 0.12068813306637502
+    "value": 0.14786204610985326
   },
   "I-D5-trends": {
-    "date": "2026-12-04",
-    "fetched_at": "2026-12-04T18:56:28.115038",
-    "observation_date": "2026-12-04",
-    "source": "Google Trends trending RSS (geo=BE) — 2/10 trends stress-relevant, aandeel zoekvolume 0.30 (stress-trends: faillissement, meisje)",
-    "value": 0.3043
+    "date": "2026-12-05",
+    "fetched_at": "2026-12-05T13:16:07.044640",
+    "observation_date": "2026-12-05",
+    "source": "Google Trends trending RSS (geo=BE) — 0/10 trends stress-relevant, aandeel zoekvolume 0.00 (stress-trends: geen)",
+    "value": 0.0
   }
 }
