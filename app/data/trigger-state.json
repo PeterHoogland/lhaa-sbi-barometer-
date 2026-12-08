@@ -9,17 +9,12 @@
     "indicator.red:I-D1-002": "2026-08-12T14:08:33.543Z",
     "indicator.red:I-D1-003": "2026-06-04T11:46:59.582Z",
     "indicator.red:I-D5-001": "2026-11-13T12:10:40.207Z",
-    "indicator.spike:I-D5-001": "2026-11-23T15:53:35.132Z",
+    "indicator.spike:I-D5-001": "2026-12-08T18:02:16.753Z",
     "emotie.spike": "2026-11-24T15:44:34.708Z",
     "indicator.spike:I-D5-003": "2026-11-15T11:59:10.269Z",
     "indicator.red:I-D5-003": "2026-11-05T12:16:37.026Z"
   },
   "recent": [
-    {
-      "key": "composite.amber:composite",
-      "fired_at": "2026-10-19T06:12:17.971Z",
-      "severity": "let_op"
-    },
     {
       "key": "emotie.spike:I-D5-emotie",
       "fired_at": "2026-10-20T09:59:42.238Z",
@@ -264,6 +259,11 @@
       "key": "composite.amber:composite",
       "fired_at": "2026-12-07T15:09:47.374Z",
       "severity": "let_op"
+    },
+    {
+      "key": "indicator.spike:I-D5-001",
+      "fired_at": "2026-12-08T18:02:16.753Z",
+      "severity": "hoog"
     }
   ]
 }

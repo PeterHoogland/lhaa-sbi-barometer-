@@ -1,21 +1,21 @@
 {
   "I-D1-004": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:43:09.051710",
+    "fetched_at": "2026-12-08T17:52:58.403471",
     "observation_date": "2026-12-08",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
-    "value": 0.975
+    "value": 0.9859
   },
   "I-D1-009": {
     "date": "2026-12-07",
-    "fetched_at": "2026-12-08T15:43:11.973901",
+    "fetched_at": "2026-12-08T17:53:01.110706",
     "observation_date": "2026-12-07",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
     "value": 15.08
   },
   "I-D1-010": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:43:12.355415",
+    "fetched_at": "2026-12-08T17:53:01.499030",
     "observation_date": "2026-12-08",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
@@ -29,10 +29,10 @@
   },
   "I-D2-001-rt": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:50:42.864145",
+    "fetched_at": "2026-12-08T17:59:47.735927",
     "observation_date": "2026-12-08",
-    "source": "Verkeerscentrum DATEX II v3 — 55 files, 152.98 km totale filelengte (langste 9.45 km), snapshot 2026-12-08",
-    "value": 152.98
+    "source": "Verkeerscentrum DATEX II v3 — 24 files, 67.34 km totale filelengte (langste 9.52 km), snapshot 2026-12-08",
+    "value": 67.34
   },
   "I-D2-009": {
     "date": "2026-11-22",
@@ -43,91 +43,91 @@
   },
   "I-D2-009S": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:49:46.270948",
+    "fetched_at": "2026-12-08T17:58:51.782338",
     "observation_date": "2026-12-08",
-    "source": "iRail API (NMBS/SNCB-verstoringen, 1 ongepland)",
-    "value": 1.0
+    "source": "iRail API (NMBS/SNCB-verstoringen, 2 ongepland)",
+    "value": 2.0
   },
   "I-D2-delijn": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:50:44.876546",
+    "fetched_at": "2026-12-08T17:59:49.740411",
     "observation_date": "2026-12-08",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 1092 vertraagd (≥3min), 12 service-alerts (Vlaanderen)",
-    "value": 1092.0
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 531 vertraagd (≥3min), 12 service-alerts (Vlaanderen)",
+    "value": 531.0
   },
   "I-D2-stib": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:50:43.430767",
+    "fetched_at": "2026-12-08T17:59:48.294500",
     "observation_date": "2026-12-08",
     "source": "STIB/MIVB TravellersInformation (Brussel, 299 actieve items; CC BY 4.0)",
     "value": 299.0
   },
   "I-D3-001": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:43:14.627953",
+    "fetched_at": "2026-12-08T17:53:04.172401",
     "observation_date": "2026-11",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.1
   },
   "I-D3-002": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:43:15.765109",
+    "fetched_at": "2026-12-08T17:53:05.016922",
     "observation_date": "2026-12-08",
     "source": "Energy-Charts (Fraunhofer ISE, BE day-ahead)",
     "value": 279.29586956521734
   },
   "I-D3-003": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:43:25.513731",
+    "fetched_at": "2026-12-08T17:53:11.426047",
     "observation_date": "2026-10",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.00pp, ~0 werkzoekenden, proxy voor ontslagen)",
     "value": 0.0
   },
   "I-D3-003S": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:50:41.612175",
+    "fetched_at": "2026-12-08T17:59:46.592500",
     "observation_date": "2026-12-08",
-    "source": "Ontslag-radar: 8 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen, ~32700 expliciet genoemde jobs; SECUNDAIR, trefwoord-detectie, niet in composiet",
-    "value": 8.0
+    "source": "Ontslag-radar: 11 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen, ~32600 expliciet genoemde jobs; SECUNDAIR, trefwoord-detectie, niet in composiet",
+    "value": 11.0
   },
   "I-D3-005": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:43:38.321790",
+    "fetched_at": "2026-12-08T17:53:30.173175",
     "observation_date": "2026-10",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.6
   },
   "I-D3-006": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:44:01.819659",
+    "fetched_at": "2026-12-08T17:53:42.025270",
     "observation_date": "2026-10",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.87
   },
   "I-D3-007": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:44:03.348333",
+    "fetched_at": "2026-12-08T17:53:43.358949",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:44:03.022043",
+    "fetched_at": "2026-12-08T17:53:43.034494",
     "observation_date": "2026-12-08",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
     "value": 1.0284636908514173
   },
   "I-D5-001": {
-    "date": "2026-12-06",
-    "fetched_at": "2026-12-06T14:16:30.413140",
-    "observation_date": "2026-12-06",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1025/1073 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.18 / midden +0.12 / ouder +0.10. Negatiefste headlines: «Braziliaanse president Lula laat huidkanker op arm weghalen, Bolsonaro uit ziekenhuis ontslagen · Hoewel Jean Ledegen misschien wel meer slachtoffers heeft gemaakt, valt de vergelijking met Dutroux moeilijk te maken · Twee gewonden na schietpartij vlak bij Zuidstation in Brussel Er zijn zaterdagavond twee gewonden gevallen bij een schie»; emotie-profiel headlines (matches/100 woorden): woede 0.08 / angst 0.17 / verdriet 0.15 / walging 0.02 (dominant: angst)",
-    "value": 0.47
+    "date": "2026-12-08",
+    "fetched_at": "2026-12-08T17:55:23.194413",
+    "observation_date": "2026-12-08",
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1024/1067 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.20 / midden +0.21 / ouder +0.24. Negatiefste headlines: «Slachtoffers schietpartij aan Zuidstation buiten levensgevaar, verdachte opgepakt In de gemeente Sint-Gillis zijn zaterd · 80-jarige bewoner naar ziekenhuis na brand in bergruimte Op de Nieuwe Herberg in Alveringem brak dinsdagochtend brand ui · Chips die naar vape smaken? Klinkt goor, maar het kan nóg perverser»; emotie-profiel headlines (matches/100 woorden): woede 0.07 / angst 0.16 / verdriet 0.14 / walging 0.01 (dominant: angst)",
+    "value": 1.1844
   },
   "I-D5-002": {
     "date": "2026-12-07",
-    "fetched_at": "2026-12-08T15:46:09.855674",
+    "fetched_at": "2026-12-08T17:55:23.509818",
     "observation_date": "2026-12-07",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
     "value": 26.831
@@ -148,16 +148,16 @@
   },
   "I-D5-mastodon": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:49:47.978911",
+    "fetched_at": "2026-12-08T17:58:53.012663",
     "observation_date": "2026-12-08",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 39 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
     "value": -0.3716723724116377
   },
   "I-D5-trends": {
     "date": "2026-12-08",
-    "fetched_at": "2026-12-08T15:50:41.753236",
+    "fetched_at": "2026-12-08T17:59:46.798264",
     "observation_date": "2026-12-08",
-    "source": "Google Trends trending RSS (geo=BE) — 1/10 trends stress-relevant, aandeel zoekvolume 0.04 (stress-trends: huis gemaakt)",
-    "value": 0.0362
+    "source": "Google Trends trending RSS (geo=BE) — 0/10 trends stress-relevant, aandeel zoekvolume 0.00 (stress-trends: geen)",
+    "value": 0.0
   }
 }

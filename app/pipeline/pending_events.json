@@ -109141,5 +109141,59 @@
     "link": "https://www.tvoost.be/nieuws/trucker-zwaargewond-na-crash-langs-e34-in-moerbeke-waas-216508",
     "auto_detected": true,
     "review_status": "pending"
+  },
+  {
+    "date": "2026-12-08",
+    "magnitude": 1,
+    "title": "Palestijnse president Mahmoud Abbas moet rust nemen na \"licht ongeval\"",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2026/06/15/5cf3caf0-f62d-41b5-a7d7-12baf969bc1c.jpg",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-08",
+    "magnitude": 1,
+    "title": "“Weerzinwekkend” dat Brusselmans zich als slachtoffer van gemeenschap presenteert, zegt Joodse koepelorganisatie FJO",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/binnenland/weerzinwekkend-dat-brusselmans-zich-als-slachtoffer-van-gemeenschap-presenteert-zegt-joodse-koepelorganisatie-fjo~a186a54b/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-08",
+    "magnitude": 5,
+    "title": "Brusselaar in de cel voor aanslag met brandbom in Steenhuffel",
+    "source": "Bruzz",
+    "link": "https://www.bruzz.be/actua/veiligheid/brusselaar-de-cel-voor-aanslag-met-brandbom-steenhuffel-2026-12-08",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-08",
+    "magnitude": 1,
+    "title": "Twee auto’s betrokken bij ongeval op Europalaan in Genk, file richting Maasmechelen",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/regio/limburg/genk/twee-autos-betrokken-bij-ongeval-op-europalaan-in-genk-file-richting-maasmechelen/165765495.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-08",
+    "magnitude": 1,
+    "title": "“Weerzinwekkend” dat Herman Brusselmans zich als slachtoffer Joodse gemeenschap presenteert, zegt Forum der Joodse Organisaties",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/binnenland/weerzinwekkend-dat-herman-brusselmans-zich-als-slachtoffer-joodse-gemeenschap-presenteert-zegt-forum-der-joodse-organisaties/165761041.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-08",
+    "magnitude": 1,
+    "title": "Erfgoedkring herdenkt honderden doden op Sint-Nicolaasdag 1648 met bloemenhulde",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/regio/limburg/oudsbergen/erfgoedkring-herdenkt-honderden-doden-op-sint-nicolaasdag-1648-met-bloemenhulde/165758491.html",
+    "auto_detected": true,
+    "review_status": "pending"
   }
 ]
