@@ -109501,5 +109501,50 @@
     "link": "https://www.tvoost.be/nieuws/15-nieuwe-noodwoningen-in-oost-vlaanderen-een-investering-van-18-miljoen-euro-216485",
     "auto_detected": true,
     "review_status": "pending"
+  },
+  {
+    "date": "2026-12-09",
+    "magnitude": 5,
+    "title": "‘Ik bel de politie niet. Ik ga je niet aangeven’: AI-chatbots kunnen een turbo op terreur zetten",
+    "source": "De Morgen",
+    "link": "https://www.demorgen.be/nieuws/ik-bel-de-politie-niet-ik-ga-je-niet-aangeven-ai-chatbots-kunnen-een-turbo-op-terreur-zetten~b0d5b4f8/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-09",
+    "magnitude": 1,
+    "title": "Aandeel Belgen dat auto jaarlijks laat onderhouden, daalt: hoe komt dat? En welke risico’s zijn daaraan verbonden bij een ongeval?",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/mobiliteit/aandeel-belgen-dat-auto-jaarlijks-laat-onderhouden-daalt-hoe-komt-dat-en-welke-risicos-zijn-daaraan-verbonden-bij-een-ongeval~a1cc730b/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-09",
+    "magnitude": 1,
+    "title": "Baseballclub en school in rouw na dodelijk ongeluk van Aiden (14) in Kuurne: “De wereld staat even stil”",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/kortrijk/baseballclub-en-school-in-rouw-na-dodelijk-ongeluk-van-aiden-14-in-kuurne-de-wereld-staat-even-stil~aafdd8ac/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-09",
+    "magnitude": 1,
+    "title": "WHO waarschuwt dat strijd tegen malaria slabakt",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/buitenland/who-waarschuwt-dat-strijd-tegen-malaria-slabakt/165864416.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-09",
+    "magnitude": 1,
+    "title": "Al meer dan 40.000 euro ingezameld voor OG Vorselaar na phishing: ook Ruben Van Gucht steunt getroffen club",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/regio/antwerpen/kempen/vorselaar/al-meer-dan-40.000-euro-ingezameld-voor-og-vorselaar-na-phishing-ook-ruben-van-gucht-steunt-getroffen-club/165852228.html",
+    "auto_detected": true,
+    "review_status": "pending"
   }
 ]
