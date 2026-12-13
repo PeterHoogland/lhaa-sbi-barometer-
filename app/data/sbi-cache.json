@@ -1,21 +1,21 @@
 {
   "I-D1-004": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:11:38.396912",
+    "fetched_at": "2026-12-13T19:46:16.341789",
     "observation_date": "2026-12-13",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
-    "value": 0.805
+    "value": 0.7412
   },
   "I-D1-009": {
     "date": "2026-12-12",
-    "fetched_at": "2026-12-13T08:11:41.196114",
+    "fetched_at": "2026-12-13T19:46:18.777497",
     "observation_date": "2026-12-12",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
     "value": 58.87
   },
   "I-D1-010": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:11:41.582606",
+    "fetched_at": "2026-12-13T19:46:19.163695",
     "observation_date": "2026-12-13",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
@@ -35,109 +35,109 @@
     "value": 2.07
   },
   "I-D2-009": {
-    "date": "2026-12-12",
-    "fetched_at": "2026-12-12T19:28:50.568135",
-    "observation_date": "2026-12-12",
-    "source": "Infrabel stiptheid-van-vandaag-per-uur (2377 metingen, 15 uren, dag tot 20u)",
-    "value": 3.071098022717711
+    "date": "2026-12-13",
+    "fetched_at": "2026-12-13T19:46:20.602139",
+    "observation_date": "2026-12-13",
+    "source": "Infrabel stiptheid-van-vandaag-per-uur (2196 metingen, 15 uren, dag tot 20u)",
+    "value": 3.0965391621129323
   },
   "I-D2-009S": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:17:19.014262",
+    "fetched_at": "2026-12-13T19:50:26.788721",
     "observation_date": "2026-12-13",
-    "source": "iRail API (NMBS/SNCB-verstoringen, 0 ongepland)",
-    "value": 0.0
+    "source": "iRail API (NMBS/SNCB-verstoringen, 1 ongepland)",
+    "value": 1.0
   },
   "I-D2-delijn": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:18:16.455926",
+    "fetched_at": "2026-12-13T19:51:24.379816",
     "observation_date": "2026-12-13",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 159 vertraagd (≥3min), 9 service-alerts (Vlaanderen)",
-    "value": 159.0
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 205 vertraagd (≥3min), 8 service-alerts (Vlaanderen)",
+    "value": 205.0
   },
   "I-D2-stib": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:18:15.247796",
+    "fetched_at": "2026-12-13T19:51:23.297274",
     "observation_date": "2026-12-13",
-    "source": "STIB/MIVB TravellersInformation (Brussel, 306 actieve items; CC BY 4.0)",
-    "value": 306.0
+    "source": "STIB/MIVB TravellersInformation (Brussel, 274 actieve items; CC BY 4.0)",
+    "value": 274.0
   },
   "I-D3-001": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:11:43.764543",
+    "fetched_at": "2026-12-13T19:46:20.938630",
     "observation_date": "2026-11",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.1
   },
   "I-D3-002": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:11:44.756415",
+    "fetched_at": "2026-12-13T19:46:21.821596",
     "observation_date": "2026-12-13",
     "source": "Energy-Charts (Fraunhofer ISE, BE day-ahead)",
     "value": 153.4502173913043
   },
   "I-D3-003": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:11:45.949477",
+    "fetched_at": "2026-12-13T19:46:22.802049",
     "observation_date": "2026-10",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.00pp, ~0 werkzoekenden, proxy voor ontslagen)",
     "value": 0.0
   },
   "I-D3-003S": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:18:13.336955",
+    "fetched_at": "2026-12-13T19:51:21.425397",
     "observation_date": "2026-12-13",
-    "source": "Ontslag-radar: 3 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
-    "value": 3.0
+    "source": "Ontslag-radar: 4 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
+    "value": 4.0
   },
   "I-D3-005": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:11:46.979258",
+    "fetched_at": "2026-12-13T19:46:23.831695",
     "observation_date": "2026-10",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.6
   },
   "I-D3-006": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:11:47.534555",
+    "fetched_at": "2026-12-13T19:46:24.339984",
     "observation_date": "2026-10",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.87
   },
   "I-D3-007": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:11:49.337603",
+    "fetched_at": "2026-12-13T19:46:25.718026",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:11:49.000087",
+    "fetched_at": "2026-12-13T19:46:25.399016",
     "observation_date": "2026-12-13",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
-    "value": 1.0193354871275975
+    "value": 1.0137442813728
   },
   "I-D5-001": {
-    "date": "2026-12-12",
-    "fetched_at": "2026-12-12T19:31:16.571694",
-    "observation_date": "2026-12-12",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1024/1070 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong -0.15 / midden -0.17 / ouder -0.15. Negatiefste headlines: «Violent incendie à Middelkerke : 400 porcelets ont péri Une enquête doit déterminer les causes de l'incendie. ... · Franse journaliste onder vuur: heeft Anne-Isabelle Tollet haar reis naar Noord-Korea verzonnen? · Na de val van de regering De Wever: woede, ongeloof en harde kritiek Premier Bart De Wever heeft het ontslag van zijn re»; emotie-profiel headlines (matches/100 woorden): woede 0.10 / angst 0.12 / verdriet 0.14 / walging 0.02 (dominant: verdriet)",
-    "value": 1.944
+    "date": "2026-12-13",
+    "fetched_at": "2026-12-13T19:48:07.719445",
+    "observation_date": "2026-12-13",
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1014/1071 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong -0.07 / midden -0.12 / ouder -0.16. Negatiefste headlines: «Violent incendie à Middelkerke : 400 porcelets ont péri Une enquête doit déterminer les causes de l'incendie. ... · Twee doden en twintig gewonden na ongeluk met Flixbus bij Hagenow in Noord-Duitsland · Un mort et un blessé après des coups de feu à Berlin, l'auteur toujours en fuite La police est toujours à la recherche d»; emotie-profiel headlines (matches/100 woorden): woede 0.10 / angst 0.11 / verdriet 0.14 / walging 0.02 (dominant: verdriet)",
+    "value": 0.0989
   },
   "I-D5-002": {
     "date": "2026-12-12",
-    "fetched_at": "2026-12-13T08:13:47.379159",
+    "fetched_at": "2026-12-13T19:48:07.968840",
     "observation_date": "2026-12-12",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
     "value": 26.665
   },
   "I-D5-003": {
-    "date": "2026-12-10",
-    "fetched_at": "2026-12-10T07:35:14.187314",
-    "observation_date": "2026-12-10",
-    "source": "GDELT DOC v2 timelinevol — intensiteit zware negatieve gebeurtenissen (oorlog/geweld/ramp/terreur, sourcecountry:BE, 3d-venster); 28 RSS-kandidaten naar pending voor menselijke review",
-    "value": 0.2705
+    "date": "2026-12-13",
+    "fetched_at": "2026-12-13T19:49:41.116063",
+    "observation_date": "2026-12-13",
+    "source": "GDELT DOC v2 timelinevol — intensiteit zware negatieve gebeurtenissen (oorlog/geweld/ramp/terreur, sourcecountry:BE, 3d-venster); 26 RSS-kandidaten naar pending voor menselijke review",
+    "value": 0.033467
   },
   "I-D5-006S": {
     "date": "2026-11-17",
@@ -148,16 +148,16 @@
   },
   "I-D5-mastodon": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:17:21.641889",
+    "fetched_at": "2026-12-13T19:50:28.061305",
     "observation_date": "2026-12-13",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 39 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
-    "value": -0.16433458301185425
+    "value": -0.08891980171472003
   },
   "I-D5-trends": {
     "date": "2026-12-13",
-    "fetched_at": "2026-12-13T08:18:13.503835",
+    "fetched_at": "2026-12-13T19:51:21.734807",
     "observation_date": "2026-12-13",
-    "source": "Google Trends trending RSS (geo=BE) — 5/10 trends stress-relevant, aandeel zoekvolume 0.68 (stress-trends: oude heerbaan, koopkracht, zolder, het laatste nieuws, shamonda virus duitsland)",
-    "value": 0.68
+    "source": "Google Trends trending RSS (geo=BE) — 0/10 trends stress-relevant, aandeel zoekvolume 0.00 (stress-trends: geen)",
+    "value": 0.0
   }
 }
