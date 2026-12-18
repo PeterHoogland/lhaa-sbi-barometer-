@@ -1,21 +1,21 @@
 {
   "I-D1-004": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:28:09.772238",
+    "fetched_at": "2026-12-18T10:59:20.475070",
     "observation_date": "2026-12-18",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
     "value": 0.5825
   },
   "I-D1-009": {
     "date": "2026-12-17",
-    "fetched_at": "2026-12-18T10:28:14.190176",
+    "fetched_at": "2026-12-18T10:59:23.008651",
     "observation_date": "2026-12-17",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
     "value": 37.21
   },
   "I-D1-010": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:28:14.962873",
+    "fetched_at": "2026-12-18T10:59:23.415644",
     "observation_date": "2026-12-18",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
@@ -29,10 +29,10 @@
   },
   "I-D2-001-rt": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:35:11.635355",
+    "fetched_at": "2026-12-18T11:05:44.041108",
     "observation_date": "2026-12-18",
-    "source": "Verkeerscentrum DATEX II v3 — 13 files, 16.18 km totale filelengte (langste 2.8 km), snapshot 2026-12-18",
-    "value": 16.18
+    "source": "Verkeerscentrum DATEX II v3 — 15 files, 27.04 km totale filelengte (langste 5.09 km), snapshot 2026-12-18",
+    "value": 27.04
   },
   "I-D2-009": {
     "date": "2026-12-13",
@@ -43,94 +43,94 @@
   },
   "I-D2-009S": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:34:08.091656",
+    "fetched_at": "2026-12-18T11:04:50.731154",
     "observation_date": "2026-12-18",
     "source": "iRail API (NMBS/SNCB-verstoringen, 1 ongepland)",
     "value": 1.0
   },
   "I-D2-delijn": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:35:15.171212",
+    "fetched_at": "2026-12-18T11:05:46.306575",
     "observation_date": "2026-12-18",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 624 vertraagd (≥3min), 2822 service-alerts (Vlaanderen)",
-    "value": 624.0
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 615 vertraagd (≥3min), 2821 service-alerts (Vlaanderen)",
+    "value": 615.0
   },
   "I-D2-stib": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:35:12.682218",
+    "fetched_at": "2026-12-18T11:05:44.593684",
     "observation_date": "2026-12-18",
     "source": "STIB/MIVB TravellersInformation (Brussel, 291 actieve items; CC BY 4.0)",
     "value": 291.0
   },
   "I-D3-001": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:28:17.979673",
+    "fetched_at": "2026-12-18T10:59:25.654793",
     "observation_date": "2026-11",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.1
   },
   "I-D3-002": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:28:18.779605",
+    "fetched_at": "2026-12-18T10:59:26.144216",
     "observation_date": "2026-12-18",
     "source": "Energy-Charts (Fraunhofer ISE, BE day-ahead)",
     "value": 162.85923913043484
   },
   "I-D3-003": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:28:24.613865",
+    "fetched_at": "2026-12-18T10:59:29.938337",
     "observation_date": "2026-10",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.00pp, ~0 werkzoekenden, proxy voor ontslagen)",
     "value": 0.0
   },
   "I-D3-003S": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:35:10.018825",
+    "fetched_at": "2026-12-18T11:05:42.888752",
     "observation_date": "2026-12-18",
-    "source": "Ontslag-radar: 2 artikels met collectief-ontslag-thema in 17 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
-    "value": 2.0
+    "source": "Ontslag-radar: 6 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
+    "value": 6.0
   },
   "I-D3-005": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:28:28.827311",
+    "fetched_at": "2026-12-18T10:59:36.265132",
     "observation_date": "2026-10",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.6
   },
   "I-D3-006": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:28:32.192001",
+    "fetched_at": "2026-12-18T10:59:40.761378",
     "observation_date": "2026-10",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.87
   },
   "I-D3-007": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:28:33.785957",
+    "fetched_at": "2026-12-18T10:59:42.673799",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:28:33.228845",
+    "fetched_at": "2026-12-18T10:59:42.351791",
     "observation_date": "2026-12-18",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
     "value": 0.947761300295177
   },
   "I-D5-001": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:30:21.655790",
+    "fetched_at": "2026-12-18T11:01:08.172627",
     "observation_date": "2026-12-18",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 998/1055 unieke artikels na dedup, 17 bronnen, poststratificatie): negativiteit jong +0.33 / midden +0.29 / ouder +0.31. Negatiefste headlines: «Déchets nucléaires : le risque accru d’un naufrage Un édito de François Mathieu ... · De dreiging van een volgende oorlog hangt boven de wereld. Wat zijn de verwachtingen voor 2027? · Eisenkot belooft “racistisch” geweld in te dammen na aanvallen op Arabische Israëli’s <p>Volg hier de laatste updates ov»; emotie-profiel headlines (matches/100 woorden): woede 0.10 / angst 0.15 / verdriet 0.12 / walging 0.03 (dominant: angst)",
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1016/1065 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.10 / midden +0.06 / ouder +0.08. Negatiefste headlines: «Déchets nucléaires : le risque accru d’un naufrage Un édito de François Mathieu ... · Woede, dwaasheid en verrotting in de kern van Europa: brengt 2027 ons een catastrofe? · De dreiging van een volgende oorlog hangt boven de wereld. Wat zijn de verwachtingen voor 2027?»; emotie-profiel headlines (matches/100 woorden): woede 0.09 / angst 0.16 / verdriet 0.12 / walging 0.02 (dominant: angst)",
     "value": -0.0955
   },
   "I-D5-002": {
     "date": "2026-12-17",
-    "fetched_at": "2026-12-18T10:30:22.642375",
+    "fetched_at": "2026-12-18T11:01:08.503207",
     "observation_date": "2026-12-17",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
-    "value": 29.295
+    "value": 28.224
   },
   "I-D5-003": {
     "date": "2026-12-17",
@@ -148,16 +148,16 @@
   },
   "I-D5-mastodon": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:34:09.829518",
+    "fetched_at": "2026-12-18T11:04:51.856889",
     "observation_date": "2026-12-18",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 39 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
     "value": 0.18276587254938464
   },
   "I-D5-trends": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-18T10:35:10.204125",
+    "fetched_at": "2026-12-18T11:05:43.108545",
     "observation_date": "2026-12-18",
     "source": "Google Trends trending RSS (geo=BE) — 2/10 trends stress-relevant, aandeel zoekvolume 0.10 (stress-trends: politiezone grens, rouwadvertentie)",
-    "value": 0.0991
+    "value": 0.1048
   }
 }
