@@ -1,21 +1,21 @@
 {
   "I-D1-004": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:43:50.500055",
+    "fetched_at": "2026-12-19T19:13:05.914463",
     "observation_date": "2026-12-19",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
     "value": 0.72
   },
   "I-D1-009": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-19T15:43:53.438396",
+    "fetched_at": "2026-12-19T19:13:08.438075",
     "observation_date": "2026-12-18",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
     "value": 33.4
   },
   "I-D1-010": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:43:53.888960",
+    "fetched_at": "2026-12-19T19:13:08.819151",
     "observation_date": "2026-12-19",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
@@ -35,108 +35,108 @@
     "value": 12.77
   },
   "I-D2-009": {
-    "date": "2026-12-13",
-    "fetched_at": "2026-12-13T19:46:20.602139",
-    "observation_date": "2026-12-13",
-    "source": "Infrabel stiptheid-van-vandaag-per-uur (2196 metingen, 15 uren, dag tot 20u)",
-    "value": 3.0965391621129323
+    "date": "2026-12-19",
+    "fetched_at": "2026-12-19T19:13:10.416219",
+    "observation_date": "2026-12-19",
+    "source": "Infrabel stiptheid-van-vandaag-per-uur (2263 metingen, 15 uren, dag tot 20u)",
+    "value": 3.9770216526734403
   },
   "I-D2-009S": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:49:22.269139",
+    "fetched_at": "2026-12-19T19:18:25.447064",
     "observation_date": "2026-12-19",
-    "source": "iRail API (NMBS/SNCB-verstoringen, 0 ongepland)",
-    "value": 0.0
+    "source": "iRail API (NMBS/SNCB-verstoringen, 1 ongepland)",
+    "value": 1.0
   },
   "I-D2-delijn": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:50:21.541114",
+    "fetched_at": "2026-12-19T19:19:20.349332",
     "observation_date": "2026-12-19",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 494 vertraagd (≥3min), 2394 service-alerts (Vlaanderen)",
-    "value": 494.0
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 290 vertraagd (≥3min), 2389 service-alerts (Vlaanderen)",
+    "value": 290.0
   },
   "I-D2-stib": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:50:19.463472",
+    "fetched_at": "2026-12-19T19:19:18.677934",
     "observation_date": "2026-12-19",
-    "source": "STIB/MIVB TravellersInformation (Brussel, 255 actieve items; CC BY 4.0)",
-    "value": 255.0
+    "source": "STIB/MIVB TravellersInformation (Brussel, 251 actieve items; CC BY 4.0)",
+    "value": 251.0
   },
   "I-D3-001": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:43:56.403511",
+    "fetched_at": "2026-12-19T19:13:10.834171",
     "observation_date": "2026-11",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.1
   },
   "I-D3-002": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:43:57.168768",
+    "fetched_at": "2026-12-19T19:13:11.263861",
     "observation_date": "2026-12-19",
     "source": "Energy-Charts (Fraunhofer ISE, BE day-ahead)",
     "value": 114.6008695652174
   },
   "I-D3-003": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:44:02.673991",
+    "fetched_at": "2026-12-19T19:13:25.785058",
     "observation_date": "2026-10",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.00pp, ~0 werkzoekenden, proxy voor ontslagen)",
     "value": 0.0
   },
   "I-D3-003S": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:50:17.514440",
+    "fetched_at": "2026-12-19T19:19:16.891630",
     "observation_date": "2026-12-19",
     "source": "Ontslag-radar: 3 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
     "value": 3.0
   },
   "I-D3-005": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:44:08.428167",
+    "fetched_at": "2026-12-19T19:13:35.438571",
     "observation_date": "2026-10",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.6
   },
   "I-D3-006": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:44:12.270349",
+    "fetched_at": "2026-12-19T19:13:41.295150",
     "observation_date": "2026-10",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.87
   },
   "I-D3-007": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:44:14.328021",
+    "fetched_at": "2026-12-19T19:13:42.583934",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:44:13.964742",
+    "fetched_at": "2026-12-19T19:13:42.253361",
     "observation_date": "2026-12-19",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
     "value": 0.9553348914411978
   },
   "I-D5-001": {
-    "date": "2026-12-18",
-    "fetched_at": "2026-12-18T16:44:28.611917",
-    "observation_date": "2026-12-18",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1020/1068 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.18 / midden +0.13 / ouder +0.14. Negatiefste headlines: «Hoofdverdachte achter dodelijke aanslag met bomauto in Albanië gearresteerd in Antwerpen · Déchets nucléaires : le risque accru d’un naufrage Un édito de François Mathieu ... · Woede, dwaasheid en verrotting in de kern van Europa: brengt 2027 ons een catastrofe?»; emotie-profiel headlines (matches/100 woorden): woede 0.08 / angst 0.15 / verdriet 0.15 / walging 0.02 (dominant: angst)",
-    "value": -0.0955
+    "date": "2026-12-19",
+    "fetched_at": "2026-12-19T19:15:30.580298",
+    "observation_date": "2026-12-19",
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1022/1076 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.03 / midden +0.00 / ouder +0.01. Negatiefste headlines: «Man in levensgevaar na steekpartij in Antwerpen-Noord Bij een steekpartij in de Dambruggestraat, in Antwerpen-Noord, is  · Live - Vier doden bij luchtaanvallen op Oekraïne • Belgisch vliegtuigonderhoudsbedrijf meldt tekort reserveonderdelen F- · De dreiging van een volgende oorlog hangt boven de wereld. Wat zijn de verwachtingen voor 2027?»; emotie-profiel headlines (matches/100 woorden): woede 0.10 / angst 0.15 / verdriet 0.15 / walging 0.02 (dominant: angst)",
+    "value": 1.1433
   },
   "I-D5-002": {
     "date": "2026-12-18",
-    "fetched_at": "2026-12-19T15:46:26.763861",
+    "fetched_at": "2026-12-19T19:15:30.858663",
     "observation_date": "2026-12-18",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
     "value": 29.062
   },
   "I-D5-003": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:48:36.256342",
+    "fetched_at": "2026-12-19T19:17:39.717962",
     "observation_date": "2026-12-19",
-    "source": "GDELT DOC v2 timelinevol — intensiteit zware negatieve gebeurtenissen (oorlog/geweld/ramp/terreur, sourcecountry:BE, 3d-venster); 27 RSS-kandidaten naar pending voor menselijke review",
+    "source": "GDELT DOC v2 timelinevol — intensiteit zware negatieve gebeurtenissen (oorlog/geweld/ramp/terreur, sourcecountry:BE, 3d-venster); 32 RSS-kandidaten naar pending voor menselijke review",
     "value": 0.044533
   },
   "I-D5-006S": {
@@ -148,14 +148,14 @@
   },
   "I-D5-mastodon": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:49:23.659856",
+    "fetched_at": "2026-12-19T19:18:26.742535",
     "observation_date": "2026-12-19",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 39 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
     "value": -0.05406539909930158
   },
   "I-D5-trends": {
     "date": "2026-12-19",
-    "fetched_at": "2026-12-19T15:50:17.896375",
+    "fetched_at": "2026-12-19T19:19:17.206055",
     "observation_date": "2026-12-19",
     "source": "Google Trends trending RSS (geo=BE) — 0/10 trends stress-relevant, aandeel zoekvolume 0.00 (stress-trends: geen)",
     "value": 0.0
