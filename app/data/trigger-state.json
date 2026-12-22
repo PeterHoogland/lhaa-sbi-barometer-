@@ -3,7 +3,7 @@
     "indicator.spike:I-D3-002": "2026-12-07T15:09:47.374Z",
     "indicator.red:I-D3-002": "2026-06-01T11:56:09.597Z",
     "composite.red": "2026-12-22T11:28:45.802Z",
-    "composite.amber": "2026-12-13T08:20:44.373Z",
+    "composite.amber": "2026-12-22T12:39:24.495Z",
     "indicator.spike:I-D1-002": "2026-08-12T14:08:33.543Z",
     "indicator.spike:I-D1-003": "2026-06-04T11:46:59.582Z",
     "indicator.red:I-D1-002": "2026-08-12T14:08:33.543Z",
@@ -15,11 +15,6 @@
     "indicator.red:I-D5-003": "2026-12-22T11:28:45.802Z"
   },
   "recent": [
-    {
-      "key": "indicator.red:I-D5-001",
-      "fired_at": "2026-10-31T15:56:20.208Z",
-      "severity": "hoog"
-    },
     {
       "key": "composite.red:composite",
       "fired_at": "2026-10-31T15:56:20.208Z",
@@ -264,6 +259,11 @@
       "key": "composite.red:composite",
       "fired_at": "2026-12-22T11:28:45.802Z",
       "severity": "hoog"
+    },
+    {
+      "key": "composite.amber:composite",
+      "fired_at": "2026-12-22T12:39:24.495Z",
+      "severity": "let_op"
     }
   ]
 }
