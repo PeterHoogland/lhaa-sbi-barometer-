@@ -1,21 +1,21 @@
 {
   "I-D1-004": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:28:28.261828",
+    "fetched_at": "2026-12-22T18:03:31.663036",
     "observation_date": "2026-12-22",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
-    "value": 0.6708
+    "value": 0.7456
   },
   "I-D1-009": {
     "date": "2026-12-21",
-    "fetched_at": "2026-12-22T12:28:32.617252",
+    "fetched_at": "2026-12-22T18:03:34.817332",
     "observation_date": "2026-12-21",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
     "value": 30.42
   },
   "I-D1-010": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:28:33.074537",
+    "fetched_at": "2026-12-22T18:03:35.335461",
     "observation_date": "2026-12-22",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
@@ -29,10 +29,10 @@
   },
   "I-D2-001-rt": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:36:57.941126",
+    "fetched_at": "2026-12-22T18:12:08.464483",
     "observation_date": "2026-12-22",
-    "source": "Verkeerscentrum DATEX II v3 — 14 files, 25.54 km totale filelengte (langste 4.35 km), snapshot 2026-12-22",
-    "value": 25.54
+    "source": "Verkeerscentrum DATEX II v3 — 4 files, 17.52 km totale filelengte (langste 7.87 km), snapshot 2026-12-22",
+    "value": 17.52
   },
   "I-D2-009": {
     "date": "2026-12-20",
@@ -43,91 +43,91 @@
   },
   "I-D2-009S": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:35:58.717827",
+    "fetched_at": "2026-12-22T18:11:06.767563",
     "observation_date": "2026-12-22",
     "source": "iRail API (NMBS/SNCB-verstoringen, 0 ongepland)",
     "value": 0.0
   },
   "I-D2-delijn": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:37:00.191248",
+    "fetched_at": "2026-12-22T18:12:10.930759",
     "observation_date": "2026-12-22",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 530 vertraagd (≥3min), 2348 service-alerts (Vlaanderen)",
-    "value": 530.0
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 467 vertraagd (≥3min), 2348 service-alerts (Vlaanderen)",
+    "value": 467.0
   },
   "I-D2-stib": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:36:58.596284",
+    "fetched_at": "2026-12-22T18:12:09.211477",
     "observation_date": "2026-12-22",
-    "source": "STIB/MIVB TravellersInformation (Brussel, 227 actieve items; CC BY 4.0)",
-    "value": 227.0
+    "source": "STIB/MIVB TravellersInformation (Brussel, 228 actieve items; CC BY 4.0)",
+    "value": 228.0
   },
   "I-D3-001": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:28:35.525378",
+    "fetched_at": "2026-12-22T18:03:39.531258",
     "observation_date": "2026-11",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.1
   },
   "I-D3-002": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:28:36.496942",
+    "fetched_at": "2026-12-22T18:03:40.406576",
     "observation_date": "2026-12-22",
     "source": "Energy-Charts (Fraunhofer ISE, BE day-ahead)",
     "value": 179.1239130434782
   },
   "I-D3-003": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:29:00.142158",
+    "fetched_at": "2026-12-22T18:04:04.111136",
     "observation_date": "2026-10",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.00pp, ~0 werkzoekenden, proxy voor ontslagen)",
     "value": 0.0
   },
   "I-D3-003S": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:36:56.795258",
+    "fetched_at": "2026-12-22T18:12:06.521103",
     "observation_date": "2026-12-22",
-    "source": "Ontslag-radar: 2 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
-    "value": 2.0
+    "source": "Ontslag-radar: 3 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
+    "value": 3.0
   },
   "I-D3-005": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:29:09.942427",
+    "fetched_at": "2026-12-22T18:04:27.820728",
     "observation_date": "2026-10",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.6
   },
   "I-D3-006": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:29:33.631271",
+    "fetched_at": "2026-12-22T18:04:51.465996",
     "observation_date": "2026-10",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.87
   },
   "I-D3-007": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:29:35.556951",
+    "fetched_at": "2026-12-22T18:04:52.905932",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:29:35.179565",
+    "fetched_at": "2026-12-22T18:04:52.486779",
     "observation_date": "2026-12-22",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
     "value": 0.9298479034690025
   },
   "I-D5-001": {
-    "date": "2026-12-21",
-    "fetched_at": "2026-12-21T12:47:36.168139",
-    "observation_date": "2026-12-21",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1022/1070 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.15 / midden +0.15 / ouder +0.13. Negatiefste headlines: «Grave accident de la route aux Émirats arabes unis : 12 morts et 31 blessés dans une collision entre un bus et un camion · Schietpartij tijdens pro-Hezbollah demonstratie in Libanon eist één dode Key takeaways Zondag vond in Beiroet een dodeli · Nouvelle agression au couteau à Anvers : un blessé grave Un homme a été grièvement blessé, samedi soir, dans le centre-v»; emotie-profiel headlines (matches/100 woorden): woede 0.09 / angst 0.16 / verdriet 0.17 / walging 0.02 (dominant: verdriet)",
-    "value": 1.5157
+    "date": "2026-12-22",
+    "fetched_at": "2026-12-22T18:07:17.104076",
+    "observation_date": "2026-12-22",
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1019/1068 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.08 / midden +0.07 / ouder +0.06. Negatiefste headlines: «Deux blessés dans un accident à Tongrinne Un accident s'est produit ce mardi matin chaussée de Namur à Tongrinne (Sombre · Une collision entre 2 voitures fait 6 blessés légers à Lontzen Un accident s’est produit le lundi 21 décembre vers 16h15 · Incendie dans un bar à Crans-Montana : Un an après le drame, le Ministère public fait le point sur l'affaire Le drame de»; emotie-profiel headlines (matches/100 woorden): woede 0.12 / angst 0.18 / verdriet 0.15 / walging 0.02 (dominant: angst)",
+    "value": 1.5126
   },
   "I-D5-002": {
     "date": "2026-12-21",
-    "fetched_at": "2026-12-22T12:31:59.483696",
+    "fetched_at": "2026-12-22T18:07:17.717377",
     "observation_date": "2026-12-21",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
     "value": 28.187
@@ -148,16 +148,16 @@
   },
   "I-D5-mastodon": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:35:59.994297",
+    "fetched_at": "2026-12-22T18:11:08.515795",
     "observation_date": "2026-12-22",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 40 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
-    "value": -0.11389074347753594
+    "value": -0.1476209022076947
   },
   "I-D5-trends": {
     "date": "2026-12-22",
-    "fetched_at": "2026-12-22T12:36:57.000749",
+    "fetched_at": "2026-12-22T18:12:07.159262",
     "observation_date": "2026-12-22",
-    "source": "Google Trends trending RSS (geo=BE) — 0/10 trends stress-relevant, aandeel zoekvolume 0.00 (stress-trends: geen)",
-    "value": 0.0
+    "source": "Google Trends trending RSS (geo=BE) — 3/10 trends stress-relevant, aandeel zoekvolume 0.26 (stress-trends: ballistische raket, jeroen pauw, oudenaarde)",
+    "value": 0.2609
   }
 }
