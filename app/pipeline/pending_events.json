@@ -113218,5 +113218,23 @@
     "link": "https://www.tvoost.be/nieuws/vrouw-61-vrijgesproken-voor-dood-van-50-jarige-man-die-tegen-haar-autodeur-reed-216956",
     "auto_detected": true,
     "review_status": "pending"
+  },
+  {
+    "date": "2026-12-23",
+    "magnitude": 3,
+    "title": "Winterstorm blaast Kerstmis weg in VS, New Jersey kondigt noodtoestand af",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2026/12/23/86bcc8d0-5545-4c5f-9293-0dc0efe22e55.jpg",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-23",
+    "magnitude": 1,
+    "title": "Nepalese VN-vredeshandhavers keren terug naar huis na dodelijke Israëlische aanval",
+    "source": "Newsmonkey",
+    "link": "https://newsmonkey.be/nepalese-vn-vredeshandhavers-keren-terug-naar-huis-na-dodelijke-israelische-aanval/",
+    "auto_detected": true,
+    "review_status": "pending"
   }
 ]
