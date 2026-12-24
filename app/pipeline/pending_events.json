@@ -113569,5 +113569,50 @@
     "link": "https://www.tvoost.be/nieuws/jonge-bestuurster-zwaargewond-bij-stevige-crash-op-e17-in-sint-niklaas-216976",
     "auto_detected": true,
     "review_status": "pending"
+  },
+  {
+    "date": "2026-12-24",
+    "magnitude": 5,
+    "title": "OCAD waarschuwt voor mogelijke aanslag vanavond tegen defensiebedrijven en verhoogt tijdelijk dreigingsniveau",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2026/12/24/8c60b398-45f1-4562-9c94-458a002573ff.jpg",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-24",
+    "magnitude": 1,
+    "title": "Studie: 34.800 doden na aardbevingen eerder dit jaar in Venezuela (vijf keer meer dan officiële dodentol)",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/buitenland/studie-34-800-doden-na-aardbevingen-eerder-dit-jaar-in-venezuela-vijf-keer-meer-dan-officiele-dodentol~af23b9a8/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-24",
+    "magnitude": 1,
+    "title": "Cyberincident op website van Proximus, oproep tot waakzaamheid",
+    "source": "De Tijd",
+    "link": "https://www.tijd.be/r/t/1/id/10710651",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-24",
+    "magnitude": 1,
+    "title": "Cyberincident op website Proximus: 'Hackers kregen geen toegang tot klantendatabase'",
+    "source": "Bruzz",
+    "link": "https://www.bruzz.be/actua/samenleving/cyberincident-op-website-van-proximus-hackers-kregen-geen-toegang-tot-klantendatabase-2026-12-24",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-24",
+    "magnitude": 1,
+    "title": "“Ze bellen ons in paniek. Soms is het de hackers betalen of failliet gaan”: op bezoek bij een cybersecuritybedrijf",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/binnenland/ze-bellen-ons-in-paniek.-soms-is-het-de-hackers-betalen-of-failliet-gaan-op-bezoek-bij-een-cybersecuritybedrijf/166735335.html",
+    "auto_detected": true,
+    "review_status": "pending"
   }
 ]
