@@ -1,21 +1,21 @@
 {
   "I-D1-004": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T17:53:55.594415",
+    "fetched_at": "2026-12-25T19:38:08.926986",
     "observation_date": "2026-12-25",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
-    "value": 0.61
+    "value": 0.641
   },
   "I-D1-009": {
     "date": "2026-12-24",
-    "fetched_at": "2026-12-25T17:54:01.872084",
+    "fetched_at": "2026-12-25T19:38:12.023875",
     "observation_date": "2026-12-24",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
     "value": 26.55
   },
   "I-D1-010": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T17:54:02.592939",
+    "fetched_at": "2026-12-25T19:38:12.499126",
     "observation_date": "2026-12-25",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
@@ -35,36 +35,36 @@
     "value": 3.93
   },
   "I-D2-009": {
-    "date": "2026-12-24",
-    "fetched_at": "2026-12-24T19:51:03.654238",
-    "observation_date": "2026-12-24",
-    "source": "Infrabel stiptheid-van-vandaag-per-uur (3143 metingen, 16 uren, dag tot 20u)",
-    "value": 3.7225580655424806
+    "date": "2026-12-25",
+    "fetched_at": "2026-12-25T19:38:14.279856",
+    "observation_date": "2026-12-25",
+    "source": "Infrabel stiptheid-van-vandaag-per-uur (2142 metingen, 15 uren, dag tot 20u)",
+    "value": 1.5873015873015928
   },
   "I-D2-009S": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T18:02:09.600941",
+    "fetched_at": "2026-12-25T19:46:14.596843",
     "observation_date": "2026-12-25",
-    "source": "iRail API (NMBS/SNCB-verstoringen, 0 ongepland)",
-    "value": 0.0
+    "source": "iRail API (NMBS/SNCB-verstoringen, 1 ongepland)",
+    "value": 1.0
   },
   "I-D2-delijn": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T18:03:23.485203",
+    "fetched_at": "2026-12-25T19:47:14.012498",
     "observation_date": "2026-12-25",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 196 vertraagd (≥3min), 2263 service-alerts (Vlaanderen)",
-    "value": 196.0
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 171 vertraagd (≥3min), 2263 service-alerts (Vlaanderen)",
+    "value": 171.0
   },
   "I-D2-stib": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T18:03:21.352041",
+    "fetched_at": "2026-12-25T19:47:12.370797",
     "observation_date": "2026-12-25",
-    "source": "STIB/MIVB TravellersInformation (Brussel, 245 actieve items; CC BY 4.0)",
-    "value": 245.0
+    "source": "STIB/MIVB TravellersInformation (Brussel, 244 actieve items; CC BY 4.0)",
+    "value": 244.0
   },
   "I-D3-001": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T17:54:05.824960",
+    "fetched_at": "2026-12-25T19:38:14.722580",
     "observation_date": "2026-11",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.1
@@ -78,56 +78,56 @@
   },
   "I-D3-003": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T17:55:08.077519",
+    "fetched_at": "2026-12-25T19:39:15.604807",
     "observation_date": "2026-10",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.00pp, ~0 werkzoekenden, proxy voor ontslagen)",
     "value": 0.0
   },
   "I-D3-003S": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T18:03:18.727693",
+    "fetched_at": "2026-12-25T19:47:10.181523",
     "observation_date": "2026-12-25",
-    "source": "Ontslag-radar: 1 artikels met collectief-ontslag-thema in 16 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
-    "value": 1.0
+    "source": "Ontslag-radar: 2 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
+    "value": 2.0
   },
   "I-D3-005": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T17:55:31.984891",
+    "fetched_at": "2026-12-25T19:40:26.020243",
     "observation_date": "2026-10",
-    "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
+    "source": "Eurostat (BE werkloosheid, seizoens-gecorrigeerd)",
     "value": 6.6
   },
   "I-D3-006": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T17:55:55.885081",
+    "fetched_at": "2026-12-25T19:40:49.727453",
     "observation_date": "2026-10",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.87
   },
   "I-D3-007": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T17:55:57.357523",
+    "fetched_at": "2026-12-25T19:40:51.259399",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T17:55:56.818036",
+    "fetched_at": "2026-12-25T19:40:50.869867",
     "observation_date": "2026-12-25",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
     "value": 0.9553146844573989
   },
   "I-D5-001": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T17:58:13.384933",
+    "fetched_at": "2026-12-25T19:42:37.574880",
     "observation_date": "2026-12-25",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 985/1051 unieke artikels na dedup, 16 bronnen, poststratificatie): negativiteit jong +0.20 / midden +0.17 / ouder +0.18. Negatiefste headlines: «Mogelijke aanslag tegen Belgische defensiebedrijven, OCAD verhoogt tijdelijk dreigingsniveau · Catastrophe humanitaire en RDC: au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa Des pluies dil · Twee appartementen onbewoonbaar na brand in Evere Afgelopen nacht deed zich een brand voor in een appartementsgebouw aan»; emotie-profiel headlines (matches/100 woorden): woede 0.09 / angst 0.15 / verdriet 0.13 / walging 0.02 (dominant: angst)",
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1005/1071 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.23 / midden +0.19 / ouder +0.21. Negatiefste headlines: «Mogelijke aanslag tegen Belgische defensiebedrijven, OCAD verhoogt tijdelijk dreigingsniveau · Catastrophe humanitaire en RDC: au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa Des pluies dil · Twee appartementen onbewoonbaar na brand in Evere Afgelopen nacht deed zich een brand voor in een appartementsgebouw aan»; emotie-profiel headlines (matches/100 woorden): woede 0.09 / angst 0.15 / verdriet 0.15 / walging 0.02 (dominant: angst)",
     "value": 0.9844
   },
   "I-D5-002": {
     "date": "2026-12-24",
-    "fetched_at": "2026-12-25T17:58:14.315969",
+    "fetched_at": "2026-12-25T19:42:38.112269",
     "observation_date": "2026-12-24",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
     "value": 27.026
@@ -148,16 +148,16 @@
   },
   "I-D5-mastodon": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T18:02:11.565775",
+    "fetched_at": "2026-12-25T19:46:16.140079",
     "observation_date": "2026-12-25",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 40 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
     "value": 0.1829637327282957
   },
   "I-D5-trends": {
     "date": "2026-12-25",
-    "fetched_at": "2026-12-25T18:03:19.079222",
+    "fetched_at": "2026-12-25T19:47:10.553954",
     "observation_date": "2026-12-25",
-    "source": "Google Trends trending RSS (geo=BE) — 1/10 trends stress-relevant, aandeel zoekvolume 0.17 (stress-trends: theo francken)",
-    "value": 0.1695
+    "source": "Google Trends trending RSS (geo=BE) — 1/10 trends stress-relevant, aandeel zoekvolume 0.30 (stress-trends: theo francken)",
+    "value": 0.303
   }
 }
