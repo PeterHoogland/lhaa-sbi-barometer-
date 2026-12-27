@@ -114586,5 +114586,41 @@
     "link": "https://www.tvoost.be/nieuws/vergunning-voor-stuwcomplex-in-geraardsbergen-opnieuw-vernietigd-216951",
     "auto_detected": true,
     "review_status": "pending"
+  },
+  {
+    "date": "2026-12-27",
+    "magnitude": 1,
+    "title": "Fietser (70) in levensgevaar na aanrijding in As",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2025/01/28/82a7affe-eabc-4e53-8d2d-501d54cda88b.jpg",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-27",
+    "magnitude": 5,
+    "title": "Nederlandse tiener pleegde aanslag op Antwerpen-Zuid, maar vergiste zich van adres: dader slechts 14 jaar oud",
+    "source": "De Morgen",
+    "link": "https://www.demorgen.be/nieuws/nederlandse-tiener-pleegde-aanslag-op-antwerpen-zuid-maar-vergiste-zich-van-adres-dader-slechts-14-jaar-oud~bbcd2c30/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-27",
+    "magnitude": 1,
+    "title": "Eén lichtgewonde na ongeval in Heusden",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/regio/limburg/heusden-zolder/een-lichtgewonde-na-ongeval-in-heusden/166775272.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-27",
+    "magnitude": 1,
+    "title": "Politievoertuig betrokken bij ongeval tijdens inbraakinterventie in Mechelen",
+    "source": "Gazet van Antwerpen",
+    "link": "https://www.gva.be/regio/antwerpen/rivierenland/mechelen/politievoertuig-betrokken-bij-ongeval-tijdens-inbraakinterventie-in-mechelen/166771538.html",
+    "auto_detected": true,
+    "review_status": "pending"
   }
 ]
