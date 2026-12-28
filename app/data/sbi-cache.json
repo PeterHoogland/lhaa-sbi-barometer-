@@ -1,21 +1,21 @@
 {
   "I-D1-004": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T12:56:58.884854",
+    "fetched_at": "2026-12-28T13:58:18.314022",
     "observation_date": "2026-12-28",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
     "value": 0.68
   },
   "I-D1-009": {
     "date": "2026-12-27",
-    "fetched_at": "2026-12-28T12:57:01.957524",
+    "fetched_at": "2026-12-28T13:58:21.051619",
     "observation_date": "2026-12-27",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
     "value": 30.5
   },
   "I-D1-010": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T12:57:02.413019",
+    "fetched_at": "2026-12-28T13:58:21.511683",
     "observation_date": "2026-12-28",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
@@ -29,10 +29,10 @@
   },
   "I-D2-001-rt": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T13:02:41.526464",
+    "fetched_at": "2026-12-28T14:05:51.503760",
     "observation_date": "2026-12-28",
-    "source": "Verkeerscentrum DATEX II v3 — 10 files, 17.35 km totale filelengte (langste 6.55 km), snapshot 2026-12-28",
-    "value": 17.35
+    "source": "Verkeerscentrum DATEX II v3 — 11 files, 12.15 km totale filelengte (langste 3.1 km), snapshot 2026-12-28",
+    "value": 12.15
   },
   "I-D2-009": {
     "date": "2026-12-25",
@@ -43,91 +43,91 @@
   },
   "I-D2-009S": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T13:01:42.139170",
+    "fetched_at": "2026-12-28T14:04:53.889547",
     "observation_date": "2026-12-28",
-    "source": "iRail API (NMBS/SNCB-verstoringen, 1 ongepland)",
-    "value": 1.0
+    "source": "iRail API (NMBS/SNCB-verstoringen, 0 ongepland)",
+    "value": 0.0
   },
   "I-D2-delijn": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T13:02:44.014204",
+    "fetched_at": "2026-12-28T14:05:53.575036",
     "observation_date": "2026-12-28",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 519 vertraagd (≥3min), 2285 service-alerts (Vlaanderen)",
-    "value": 519.0
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 518 vertraagd (≥3min), 2285 service-alerts (Vlaanderen)",
+    "value": 518.0
   },
   "I-D2-stib": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T13:02:42.172001",
+    "fetched_at": "2026-12-28T14:05:52.088108",
     "observation_date": "2026-12-28",
     "source": "STIB/MIVB TravellersInformation (Brussel, 248 actieve items; CC BY 4.0)",
     "value": 248.0
   },
   "I-D3-001": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T12:57:04.838068",
+    "fetched_at": "2026-12-28T13:58:26.072032",
     "observation_date": "2026-11",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.1
   },
   "I-D3-002": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T12:57:05.893256",
+    "fetched_at": "2026-12-28T13:58:27.422074",
     "observation_date": "2026-12-28",
     "source": "Energy-Charts (Fraunhofer ISE, BE day-ahead)",
     "value": 53.62413043478261
   },
   "I-D3-003": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T12:57:29.623590",
+    "fetched_at": "2026-12-28T13:58:40.451667",
     "observation_date": "2026-10",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.00pp, ~0 werkzoekenden, proxy voor ontslagen)",
     "value": 0.0
   },
   "I-D3-003S": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T13:02:40.136531",
+    "fetched_at": "2026-12-28T14:05:50.046997",
     "observation_date": "2026-12-28",
     "source": "Ontslag-radar: 5 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen, ~5129 expliciet genoemde jobs; SECUNDAIR, trefwoord-detectie, niet in composiet",
     "value": 5.0
   },
   "I-D3-005": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T12:57:46.612373",
+    "fetched_at": "2026-12-28T13:58:51.184628",
     "observation_date": "2026-10",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.6
   },
   "I-D3-006": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T12:58:03.076371",
+    "fetched_at": "2026-12-28T13:59:01.000422",
     "observation_date": "2026-10",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.87
   },
   "I-D3-007": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T12:58:04.827279",
+    "fetched_at": "2026-12-28T13:59:02.885258",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T12:58:04.441257",
+    "fetched_at": "2026-12-28T13:59:02.554299",
     "observation_date": "2026-12-28",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
     "value": 0.980441837939917
   },
   "I-D5-001": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T12:59:26.253702",
+    "fetched_at": "2026-12-28T14:00:48.301982",
     "observation_date": "2026-12-28",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1006/1071 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.30 / midden +0.34 / ouder +0.42. Negatiefste headlines: «President Cuba noemt Amerikaanse aanval \"beperkt maar onrechtvaardig\", België vraagt landgenoten zich te melden · Live - Israëlische premier grijpt in na rellen bij regeringsprotesten • Vier doden bij Israëlische aanvallen in Gaza: ‘M · Incendie à Herstal : l'homme décédé vivait à l'étage, le feu a pris dans la cuisine de son appartement La victime a été »; emotie-profiel headlines (matches/100 woorden): woede 0.06 / angst 0.16 / verdriet 0.10 / walging 0.02 (dominant: angst)",
-    "value": 1.3243
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1006/1070 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.26 / midden +0.30 / ouder +0.39. Negatiefste headlines: «President Cuba noemt Amerikaanse aanval \"beperkt maar onrechtvaardig\", België vraagt landgenoten zich te melden · Live - Israëlische premier grijpt in na rellen bij regeringsprotesten • Vier doden bij Israëlische aanvallen in Gaza: ‘M · Incendie à Herstal : l'homme décédé vivait à l'étage, le feu a pris dans la cuisine de son appartement La victime a été »; emotie-profiel headlines (matches/100 woorden): woede 0.06 / angst 0.16 / verdriet 0.11 / walging 0.02 (dominant: angst)",
+    "value": 1.3093
   },
   "I-D5-002": {
     "date": "2026-12-27",
-    "fetched_at": "2026-12-28T12:59:26.846467",
+    "fetched_at": "2026-12-28T14:00:48.878099",
     "observation_date": "2026-12-27",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
     "value": 25.654
@@ -148,16 +148,16 @@
   },
   "I-D5-mastodon": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T13:01:43.598733",
+    "fetched_at": "2026-12-28T14:04:55.431413",
     "observation_date": "2026-12-28",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 40 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
     "value": -0.22532614701380577
   },
   "I-D5-trends": {
     "date": "2026-12-28",
-    "fetched_at": "2026-12-28T13:02:40.439923",
+    "fetched_at": "2026-12-28T14:05:50.524282",
     "observation_date": "2026-12-28",
-    "source": "Google Trends trending RSS (geo=BE) — 4/10 trends stress-relevant, aandeel zoekvolume 0.20 (stress-trends: pieter gerkens, ongeval, theo francken, herman de croo)",
-    "value": 0.2045
+    "source": "Google Trends trending RSS (geo=BE) — 4/10 trends stress-relevant, aandeel zoekvolume 0.62 (stress-trends: pieter gerkens, ongeval, theo francken, wielersport)",
+    "value": 0.6154
   }
 }
