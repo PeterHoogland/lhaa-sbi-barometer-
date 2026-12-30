@@ -1,21 +1,21 @@
 {
   "I-D1-004": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:45:28.001071",
+    "fetched_at": "2026-12-30T12:37:16.612218",
     "observation_date": "2026-12-30",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
     "value": 0.675
   },
   "I-D1-009": {
     "date": "2026-12-29",
-    "fetched_at": "2026-12-30T11:45:31.139392",
+    "fetched_at": "2026-12-30T12:37:19.942526",
     "observation_date": "2026-12-29",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
     "value": 33.83
   },
   "I-D1-010": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:45:31.853138",
+    "fetched_at": "2026-12-30T12:37:20.373146",
     "observation_date": "2026-12-30",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
@@ -29,10 +29,10 @@
   },
   "I-D2-001-rt": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:52:54.965131",
+    "fetched_at": "2026-12-30T12:44:59.646251",
     "observation_date": "2026-12-30",
-    "source": "Verkeerscentrum DATEX II v3 — 18 files, 31.37 km totale filelengte (langste 7.72 km), snapshot 2026-12-30",
-    "value": 31.37
+    "source": "Verkeerscentrum DATEX II v3 — 26 files, 58.69 km totale filelengte (langste 12.26 km), snapshot 2026-12-30",
+    "value": 58.69
   },
   "I-D2-009": {
     "date": "2026-12-25",
@@ -43,28 +43,28 @@
   },
   "I-D2-009S": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:51:40.488857",
+    "fetched_at": "2026-12-30T12:43:59.610842",
     "observation_date": "2026-12-30",
-    "source": "iRail API (NMBS/SNCB-verstoringen, 3 ongepland)",
-    "value": 3.0
+    "source": "iRail API (NMBS/SNCB-verstoringen, 2 ongepland)",
+    "value": 2.0
   },
   "I-D2-delijn": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:52:58.218884",
+    "fetched_at": "2026-12-30T12:45:02.397452",
     "observation_date": "2026-12-30",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 491 vertraagd (≥3min), 2256 service-alerts (Vlaanderen)",
-    "value": 491.0
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 481 vertraagd (≥3min), 2255 service-alerts (Vlaanderen)",
+    "value": 481.0
   },
   "I-D2-stib": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:52:56.000012",
+    "fetched_at": "2026-12-30T12:45:00.327144",
     "observation_date": "2026-12-30",
-    "source": "STIB/MIVB TravellersInformation (Brussel, 253 actieve items; CC BY 4.0)",
-    "value": 253.0
+    "source": "STIB/MIVB TravellersInformation (Brussel, 254 actieve items; CC BY 4.0)",
+    "value": 254.0
   },
   "I-D3-001": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:45:36.053941",
+    "fetched_at": "2026-12-30T12:37:22.858881",
     "observation_date": "2026-11",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.1
@@ -78,56 +78,56 @@
   },
   "I-D3-003": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:46:20.103406",
+    "fetched_at": "2026-12-30T12:38:09.214676",
     "observation_date": "2026-10",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.00pp, ~0 werkzoekenden, proxy voor ontslagen)",
     "value": 0.0
   },
   "I-D3-003S": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:52:53.228157",
+    "fetched_at": "2026-12-30T12:44:58.230146",
     "observation_date": "2026-12-30",
-    "source": "Ontslag-radar: 3 artikels met collectief-ontslag-thema in 16 BE-nieuwsbronnen, ~412 expliciet genoemde jobs; SECUNDAIR, trefwoord-detectie, niet in composiet",
-    "value": 3.0
+    "source": "Ontslag-radar: 2 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen, ~412 expliciet genoemde jobs; SECUNDAIR, trefwoord-detectie, niet in composiet",
+    "value": 2.0
   },
   "I-D3-005": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:46:25.632013",
+    "fetched_at": "2026-12-30T12:38:18.311048",
     "observation_date": "2026-10",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.6
   },
   "I-D3-006": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:46:29.859338",
+    "fetched_at": "2026-12-30T12:38:22.351237",
     "observation_date": "2026-10",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.87
   },
   "I-D3-007": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:46:31.629994",
+    "fetched_at": "2026-12-30T12:38:24.170937",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:46:31.108837",
+    "fetched_at": "2026-12-30T12:38:23.814760",
     "observation_date": "2026-12-30",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
     "value": 1.0091912292077594
   },
   "I-D5-001": {
-    "date": "2026-12-28",
-    "fetched_at": "2026-12-28T14:00:48.301982",
-    "observation_date": "2026-12-28",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1006/1070 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.26 / midden +0.30 / ouder +0.39. Negatiefste headlines: «President Cuba noemt Amerikaanse aanval \"beperkt maar onrechtvaardig\", België vraagt landgenoten zich te melden · Live - Israëlische premier grijpt in na rellen bij regeringsprotesten • Vier doden bij Israëlische aanvallen in Gaza: ‘M · Incendie à Herstal : l'homme décédé vivait à l'étage, le feu a pris dans la cuisine de son appartement La victime a été »; emotie-profiel headlines (matches/100 woorden): woede 0.06 / angst 0.16 / verdriet 0.11 / walging 0.02 (dominant: angst)",
-    "value": 1.3093
+    "date": "2026-12-30",
+    "fetched_at": "2026-12-30T12:40:22.600256",
+    "observation_date": "2026-12-30",
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1019/1072 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.52 / midden +0.48 / ouder +0.51. Negatiefste headlines: «Onderzoek naar onduidelijk overlijden van vrouw (42) in Gent In de Gentse deelgemeente Ledeberg is een onderzoek gestart · Een interventie die vastloopt in slijk en chaos is geen onmogelijk scenario. De VS verliezen meer oorlogen dan ze er win · Twee appartementen onbewoonbaar na brand in Evere Afgelopen nacht deed zich een brand voor in een appartementsgebouw aan»; emotie-profiel headlines (matches/100 woorden): woede 0.09 / angst 0.17 / verdriet 0.12 / walging 0.02 (dominant: angst)",
+    "value": 2.1027
   },
   "I-D5-002": {
     "date": "2026-12-29",
-    "fetched_at": "2026-12-30T11:48:55.060109",
+    "fetched_at": "2026-12-30T12:40:23.165126",
     "observation_date": "2026-12-29",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
     "value": 25.168
@@ -148,16 +148,16 @@
   },
   "I-D5-mastodon": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:51:42.082956",
+    "fetched_at": "2026-12-30T12:44:01.305056",
     "observation_date": "2026-12-30",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 40 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
     "value": -0.07883827870355589
   },
   "I-D5-trends": {
     "date": "2026-12-30",
-    "fetched_at": "2026-12-30T11:52:53.551976",
+    "fetched_at": "2026-12-30T12:44:58.445516",
     "observation_date": "2026-12-30",
-    "source": "Google Trends trending RSS (geo=BE) — 2/10 trends stress-relevant, aandeel zoekvolume 0.34 (stress-trends: turkije, taiwan)",
-    "value": 0.3371
+    "source": "Google Trends trending RSS (geo=BE) — 0/10 trends stress-relevant, aandeel zoekvolume 0.00 (stress-trends: geen)",
+    "value": 0.0
   }
 }
