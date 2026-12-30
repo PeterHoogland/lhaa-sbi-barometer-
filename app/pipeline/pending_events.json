@@ -114946,5 +114946,293 @@
     "link": "https://www.tvoost.be/nieuws/wegen-en-verkeer-gaat-veiligheid-klaverblad-e17-in-sint-niklaas-onderzoeken-na-4-ongevallen-op-1-week-tijd-217041",
     "auto_detected": true,
     "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Ploegmaat Neymar vermist na drama op zee: moeder, baby en nanny omgekomen",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2026/12/30/97ebc5fa-6c6e-45e7-be65-b08c208d0bf7.png",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "90-jarige vrouw uit Meise overleden na zwaar ongeval in Steenhuffel, 3 anderen raakten gewond",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2026/12/29/d1eef4d4-53ef-4502-83df-c86606bd188b.png",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Daphne Paelinck over haar strijd tegen kindermisbruik: ‘Veel slachtoffers denken dat hun leven voorbij is. Dat heb ik ook gedacht’",
+    "source": "De Morgen",
+    "link": "https://www.demorgen.be/beter-leven/daphne-paelinck-over-haar-strijd-tegen-kindermisbruik-veel-slachtoffers-denken-dat-hun-leven-voorbij-is-dat-heb-ik-ook-gedacht~b2214893/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Live - Iets drukker aan Nederlandse geldautomaten na cyberincidenten bij banken • Ook Efteling slachtoffer van cyberaanval",
+    "source": "De Morgen",
+    "link": "https://www.demorgen.be/nieuws/live-iets-drukker-aan-nederlandse-geldautomaten-na-cyberincidenten-bij-banken-ook-efteling-slachtoffer-van-cyberaanval~be0a0519/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Live - Rusland voert ‘enorme aanval’ uit op Oekraïne, ook Rusland meldt dodelijke aanval • Bevrijdingsoperatie voor 223 geblokkeerde mijnwerkers in Kryvy Rih aan de gang",
+    "source": "De Morgen",
+    "link": "https://www.demorgen.be/oorlog-in-oekraine/live-bevrijdingsoperatie-voor-223-geblokkeerde-mijnwerkers-in-oekraiense-stad-kryvy-rih-aan-de-gang-na-russische-luchtaanvallen~b38bed0a/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 5,
+    "title": "Copiloot Flydubai-vlucht aangeklaagd voor poging tot kaping en terroristisch complot",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/buitenland/copiloot-flydubai-vlucht-aangeklaagd-voor-poging-tot-kaping-en-terroristisch-complot~aa13fbc5/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Ook Efteling slachtoffer van cyberaanval, pretpark waarschuwt: “Wees voorzichtig met onverwachte berichten of telefoontjes”",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/buitenland/ook-efteling-slachtoffer-van-cyberaanval-pretpark-waarschuwt-wees-voorzichtig-met-onverwachte-berichten-of-telefoontjes~a2c440ea/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Al meer dan een halve dag wordt er gezocht: ploegmaat Neymar blijft vermist na bootongeval in Brazilië, moeder, zoontje en nanny overleden",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/voetbal/al-meer-dan-een-halve-dag-wordt-er-gezocht-ploegmaat-neymar-blijft-vermist-na-bootongeval-in-brazilie-moeder-zoontje-en-nanny-overleden~af4adb6d/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Onterecht opgepakte Jordy (26) komt om bij ongeval na vrijlating: overleden broer is vermoedelijke dader van verkrachting",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/buitenland/onterecht-opgepakte-jordy-26-komt-om-bij-ongeval-na-vrijlating-overleden-broer-is-vermoedelijke-dader-van-verkrachting~abd366aa/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Een jaar na de dodelijke brand in Crans-Montana: uitbaters wisten perfect hoe gevaarlijk het plafond was. “Blijf altijd bij de vuurstokjes, anders brandt de boel af”",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/buitenland/een-jaar-na-de-dodelijke-brand-in-crans-montana-uitbaters-wisten-perfect-hoe-gevaarlijk-het-plafond-was-blijf-altijd-bij-de-vuurstokjes-anders-brandt-de-boel-af~a7cb399c7/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Tweede zwaargewonde bij dodelijk ongeval in Steenhuffel niet langer in levensgevaar: bestuurster (32) week om onbekende reden van rijvak af",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/londerzeel/tweede-zwaargewonde-bij-dodelijk-ongeval-in-steenhuffel-niet-langer-in-levensgevaar-bestuurster-32-week-om-onbekende-reden-van-rijvak-af~a1bfa97a/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Nepagent licht bejaard koppel op voor 5.600 euro: verdachten opgepakt na achtervolging",
+    "source": "Bruzz",
+    "link": "https://www.bruzz.be/actua/justitie/nepagent-licht-bejaard-koppel-op-voor-5600-euro-verdachten-opgepakt-na-achtervolging-2026-12-30",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Laatste deelsteps verdwijnen uit de straten: 'Te veel ongevallen mee'",
+    "source": "Bruzz",
+    "link": "https://www.bruzz.be/actua/mobiliteit/laatste-deelsteps-verdwijnen-uit-de-straten-te-veel-ongevallen-mee-2026-12-29",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Vandaag 50 jaar geleden: blitzcarrière Ivo Van Damme komt ten einde door verkeersongeval",
+    "source": "Bruzz",
+    "link": "https://www.bruzz.be/actua/sport/vandaag-50-jaar-geleden-blitzcarriere-ivo-van-damme-komt-ten-einde-door-verkeersongeval-2026-12-29",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "BRUZZ 24 over de staking in de gevangenissen en de laatste week Winterpret",
+    "source": "Bruzz",
+    "link": "https://www.bruzz.be/videoreeks/journaal-bruzz-24/video-bruzz-24-over-de-staking-de-gevangenissen-en-de-laatste-week-winterpret",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Staking in gevangenissen: 80 procent legt werk neer, politie springt bij in Haren",
+    "source": "Bruzz",
+    "link": "https://www.bruzz.be/actua/veiligheid/gouverneurs-vaardigen-dertigtal-vorderingen-uit-door-staking-2026-12-28",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 5,
+    "title": "Verhoogd dreigingsniveau voor Belgische defensiebedrijven blijft van kracht",
+    "source": "Bruzz",
+    "link": "https://www.bruzz.be/actua/veiligheid/verhoogd-dreigingsniveau-voor-belgische-defensiebedrijven-blijft-van-kracht-2026-12-25",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Cyberincident op website Proximus: 'Hackers kregen geen toegang tot klantendatabase'",
+    "source": "Bruzz",
+    "link": "https://www.bruzz.be/actua/samenleving/cyberincident-op-website-van-proximus-hackers-kregen-geen-toegang-tot-klantendatabase-2026-12-24",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Zoektocht opgeschaald na tragisch bootongeval in Brazilië: ploegmakker van Neymar nog steeds vermist, 3 mensen omgekomen",
+    "source": "Sporza",
+    "link": "https://images.vrt.be/width1280/2026/12/30/97ebc5fa-6c6e-45e7-be65-b08c208d0bf7.png",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Code van twee Gemini-modellen van Google gestolen",
+    "source": "Trends",
+    "link": "https://trends.knack.be/beleggen/beursnieuws/code-van-twee-gemini-modellen-van-google-gestolen/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Experimenteel kankermedicijn verkleint tumoren bij ruim 60 procent van patiënten met alvleesklierkanker",
+    "source": "Newsmonkey",
+    "link": "https://newsmonkey.be/experimenteel-kankermedicijn-verkleint-tumoren-bij-ruim-60-procent-van-patienten-met-alvleesklierkanker/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 3,
+    "title": "Eén dode en vijf gewonden bij schietpartij in Sikh-tempel in Californië",
+    "source": "Newsmonkey",
+    "link": "https://newsmonkey.be/een-dode-en-vijf-gewonden-bij-schietpartij-in-sikh-tempel-in-californie/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Russische drone-aanval doodt drie burgers in Oekraïne ondanks nieuwe afspraken over wapenstilstanden",
+    "source": "Newsmonkey",
+    "link": "https://newsmonkey.be/russische-drone-aanval-doodt-drie-burgers-in-oekraine-ondanks-nieuwe-afspraken-over-wapenstilstanden/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Explosie verwoest woongebouw in Duitse Leverkusen: één dode en vier gewonden",
+    "source": "Newsmonkey",
+    "link": "https://newsmonkey.be/explosie-verwoest-woongebouw-in-duitse-leverkusen-een-dode-en-vier-gewonden/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 5,
+    "title": "Copiloot van Flydubai-vlucht aangeklaagd voor mislukte poging om vliegtuig te kapen: “Vooropgezet terroristisch complot”",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/buitenland/copiloot-van-flydubai-vlucht-aangeklaagd-voor-mislukte-poging-om-vliegtuig-te-kapen-vooropgezet-terroristisch-complot/166882084.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "90-jarige overleden bij ongeval in Steenhuffel, 62-jarige dochter nog kritiek: “Bestuurster Range Rover week plots af van haar rijvak”",
+    "source": "Gazet van Antwerpen",
+    "link": "https://www.gva.be/binnenland/90-jarige-overleden-bij-ongeval-in-steenhuffel-62-jarige-dochter-nog-kritiek-bestuurster-range-rover-week-plots-af-van-haar-rijvak/166878714.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "30-jarige bestuurster naar het ziekenhuis gebracht na aanrijding",
+    "source": "Gazet van Antwerpen",
+    "link": "https://www.gva.be/regio/antwerpen/rivierenland/mechelen/30-jarige-bestuurster-naar-het-ziekenhuis-gebracht-na-aanrijding/166875155.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Schokkende beelden tonen hoe wagen inrijdt op vakbondsactie bij luchthaven in Charleroi",
+    "source": "Gazet van Antwerpen",
+    "link": "https://www.gva.be/binnenland/schokkende-beelden-tonen-hoe-wagen-inrijdt-op-vakbondsactie-bij-luchthaven-in-charleroi/166873748.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Wegen en Verkeer gaat veiligheid klaverblad E17 in Sint-Niklaas onderzoeken na 4 ongevallen op 1 week tijd",
+    "source": "TV Oost",
+    "link": "https://www.tvoost.be/nieuws/wegen-en-verkeer-gaat-veiligheid-klaverblad-e17-in-sint-niklaas-onderzoeken-na-4-ongevallen-op-1-week-tijd-217041",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Treinverkeer Gent-Lokeren onderbroken na ongeval en evacuatie in Destelbergen",
+    "source": "TV Oost",
+    "link": "https://www.tvoost.be/nieuws/treinverkeer-gent-lokeren-onderbroken-na-ongeval-en-evacuatie-in-destelbergen-217000",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Opnieuw ongeval op Klaverblad in Sint-Niklaas: auto met vier inzittenden komt op dak terecht",
+    "source": "TV Oost",
+    "link": "https://www.tvoost.be/nieuws/opnieuw-ongeval-op-klaverblad-in-sint-niklaas-auto-met-vier-inzittenden-komt-op-dak-terecht-216998",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 5,
+    "title": "\"Quand je l'ai vu, je me suis dit qu'on allait tous y passer\" : un homme sème la terreur à Arlon",
+    "source": "La Libre",
+    "link": "https://www.lalibre.be/belgique/judiciaire/2026/12/29/quand-je-lai-vu-je-me-suis-dit-quon-allait-tous-y-passer-un-homme-seme-la-terreur-a-arlon-YQ5ZPSJLH5GSPFVXSFKHDQ5GZU/",
+    "auto_detected": true,
+    "review_status": "pending"
   }
 ]
