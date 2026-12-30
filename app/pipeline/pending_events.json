@@ -115315,5 +115315,104 @@
     "link": "https://www.dewereldmorgen.be/dossiers/de-plannen-van-de-regering-de-wever-0",
     "auto_detected": true,
     "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Noodweer in Californië met overstromingen en een pak sneeuw (en het blijft daar nog even duren)",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2026/12/30/a2321f71-e4b3-4b53-8b41-c5c25dc6f56c.jpg",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Franse jongen van 17 omgekomen bij botsing met vrachtwagen op N8 in Alveringem",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2026/12/28/8d8c91de-0d79-4767-ac63-8fd69b48f28f.jpg",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Ploegmakker van Neymar overleden na tragisch bootongeval in Brazilië, ook zoontje en moeder komen om",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2026/12/30/cdbc1c44-40b3-406f-8e27-dfcb94555ddf.jpg",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "VN: ‘Minstens 4.400 mensen omgekomen of vermist op zes belangrijkste maritieme migratieroutes’",
+    "source": "De Morgen",
+    "link": "https://www.demorgen.be/nieuws/vn-minstens-4-400-mensen-omgekomen-of-vermist-op-zes-belangrijkste-maritieme-migratieroutes~bd862020/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Man (44) komt om het leven na val uit zendmast langs E314 in Rotselaar",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/rotselaar/man-44-komt-om-het-leven-na-val-uit-zendmast-langs-e314-in-rotselaar~a35a06fc/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Luchtvaartmaatschappij TUI Airline en Belgische reisorganisatie Connections slachtoffers van datalek: onder meer reisdata en vluchtgegevens gestolen",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/buitenland/luchtvaartmaatschappij-tui-airline-en-belgische-reisorganisatie-connections-slachtoffers-van-datalek-onder-meer-reisdata-en-vluchtgegevens-gestolen~a2c440ea/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Familie in rouw na overlijden Emilienne (90) bij zwaar verkeersongeval: “We trekken ons aan mekaar op”",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/regio/vlaams-brabant/halle-vilvoorde/londerzeel/familie-in-rouw-na-overlijden-emilienne-90-bij-zwaar-verkeersongeval-we-trekken-ons-aan-mekaar-op/166903432.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Zeker 28 doden door sneeuw in noorden van India",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/buitenland/zeker-28-doden-door-sneeuw-in-noorden-van-india/166906159.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Verdachte beschuldigd van meervoudige moord na instorting van woonblok in Leverkusen",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/crimi/verdachte-beschuldigd-van-meervoudige-moord-na-instorting-van-woonblok-in-leverkusen/166903165.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Man (44) overleden tijdens werken aan zendmast in Rotselaar",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/binnenland/man-44-overleden-tijdens-werken-aan-zendmast-in-rotselaar/166903343.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-30",
+    "magnitude": 1,
+    "title": "Familie in rouw na overlijden Emilienne (90) bij zwaar verkeersongeval in Steenhuffel: “We trekken ons aan mekaar op”",
+    "source": "Gazet van Antwerpen",
+    "link": "https://www.gva.be/binnenland/familie-in-rouw-na-overlijden-emilienne-90-bij-zwaar-verkeersongeval-in-steenhuffel-we-trekken-ons-aan-mekaar-op/166907819.html",
+    "auto_detected": true,
+    "review_status": "pending"
   }
 ]
