@@ -115639,5 +115639,23 @@
     "link": "https://www.tvoost.be/nieuws/wegen-en-verkeer-gaat-veiligheid-klaverblad-e17-in-sint-niklaas-onderzoeken-na-4-ongevallen-op-1-week-tijd-217041",
     "auto_detected": true,
     "review_status": "pending"
+  },
+  {
+    "date": "2026-12-31",
+    "magnitude": 1,
+    "title": "Wagen gaat over de kop op Universiteitslaan in Diepenbeek",
+    "source": "Het Laatste Nieuws",
+    "link": "https://www.hln.be/diepenbeek/wagen-gaat-over-de-kop-op-universiteitslaan-in-diepenbeek~a121b9ba7/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2026-12-31",
+    "magnitude": 1,
+    "title": "Vier Mercedessen botsen bij twee incidenten in dezelfde straat: één lichtgewonde",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/regio/west-vlaanderen/westhoek/ieper/vier-mercedessen-botsen-bij-twee-incidenten-in-dezelfde-straat-een-lichtgewonde/166923953.html",
+    "auto_detected": true,
+    "review_status": "pending"
   }
 ]
