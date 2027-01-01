@@ -1,21 +1,21 @@
 {
   "I-D1-004": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:33:18.130778",
+    "fetched_at": "2027-01-01T13:27:47.318635",
     "observation_date": "2027-01-01",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
     "value": 0.685
   },
   "I-D1-009": {
     "date": "2026-12-31",
-    "fetched_at": "2027-01-01T12:33:20.696721",
+    "fetched_at": "2027-01-01T13:27:50.618793",
     "observation_date": "2026-12-31",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
     "value": 79.15
   },
   "I-D1-010": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:33:21.083617",
+    "fetched_at": "2027-01-01T13:27:51.051133",
     "observation_date": "2027-01-01",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
@@ -43,91 +43,91 @@
   },
   "I-D2-009S": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:40:03.805515",
+    "fetched_at": "2027-01-01T13:33:18.188336",
     "observation_date": "2027-01-01",
-    "source": "iRail API (NMBS/SNCB-verstoringen, 2 ongepland)",
-    "value": 2.0
+    "source": "iRail API (NMBS/SNCB-verstoringen, 1 ongepland)",
+    "value": 1.0
   },
   "I-D2-delijn": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:40:59.241609",
+    "fetched_at": "2027-01-01T13:34:17.305639",
     "observation_date": "2027-01-01",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 211 vertraagd (≥3min), 2062 service-alerts (Vlaanderen)",
-    "value": 211.0
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 215 vertraagd (≥3min), 2064 service-alerts (Vlaanderen)",
+    "value": 215.0
   },
   "I-D2-stib": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:40:57.894892",
+    "fetched_at": "2027-01-01T13:34:15.778343",
     "observation_date": "2027-01-01",
     "source": "STIB/MIVB TravellersInformation (Brussel, 243 actieve items; CC BY 4.0)",
     "value": 243.0
   },
   "I-D3-001": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:33:24.403774",
+    "fetched_at": "2027-01-01T13:27:53.197259",
     "observation_date": "2026-11",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.1
   },
   "I-D3-002": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:34:34.740954",
+    "fetched_at": "2027-01-01T13:27:59.053266",
     "observation_date": "2027-01-01",
     "source": "Energy-Charts (Fraunhofer ISE, BE day-ahead)",
     "value": 59.26163043478262
   },
   "I-D3-003": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:34:46.908932",
+    "fetched_at": "2027-01-01T13:28:02.279110",
     "observation_date": "2026-10",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.00pp, ~0 werkzoekenden, proxy voor ontslagen)",
     "value": 0.0
   },
   "I-D3-003S": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:40:56.404928",
+    "fetched_at": "2027-01-01T13:34:13.852683",
     "observation_date": "2027-01-01",
-    "source": "Ontslag-radar: 5 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
-    "value": 5.0
+    "source": "Ontslag-radar: 4 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
+    "value": 4.0
   },
   "I-D3-005": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:34:51.602205",
+    "fetched_at": "2027-01-01T13:28:06.575753",
     "observation_date": "2026-10",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.6
   },
   "I-D3-006": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:34:59.225838",
+    "fetched_at": "2027-01-01T13:28:11.479159",
     "observation_date": "2026-10",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.87
   },
   "I-D3-007": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:35:00.752844",
+    "fetched_at": "2027-01-01T13:28:12.939429",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:35:00.429411",
+    "fetched_at": "2027-01-01T13:28:12.565451",
     "observation_date": "2027-01-01",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
     "value": 0.9784349461142722
   },
   "I-D5-001": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:37:04.905085",
+    "fetched_at": "2027-01-01T13:29:33.891373",
     "observation_date": "2027-01-01",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1013/1076 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.66 / midden +0.67 / ouder +0.65. Negatiefste headlines: «Nummer 1722 geactiveerd voor risico op storm of wateroverlast · Anthropic blokkeert SpaceX na geheime training van Grok: hoe de strijd om AI-data escaleert · Minstens 12 doden bij Israëlische aanvallen in Gazastrook, Israël wil dat Hamas tegen midden april ontwapent»; emotie-profiel headlines (matches/100 woorden): woede 0.09 / angst 0.18 / verdriet 0.11 / walging 0.02 (dominant: angst)",
-    "value": 1.7801
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 1011/1077 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.66 / midden +0.65 / ouder +0.63. Negatiefste headlines: «Nummer 1722 geactiveerd voor risico op storm of wateroverlast · Anthropic blokkeert SpaceX na geheime training van Grok: hoe de strijd om AI-data escaleert · Minstens 12 doden bij Israëlische aanvallen in Gazastrook, Israël wil dat Hamas tegen midden april ontwapent»; emotie-profiel headlines (matches/100 woorden): woede 0.09 / angst 0.18 / verdriet 0.12 / walging 0.03 (dominant: angst)",
+    "value": 1.7709
   },
   "I-D5-002": {
     "date": "2026-12-31",
-    "fetched_at": "2027-01-01T12:37:05.052353",
+    "fetched_at": "2027-01-01T13:29:34.495368",
     "observation_date": "2026-12-31",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
     "value": 23.221
@@ -148,16 +148,16 @@
   },
   "I-D5-mastodon": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:40:05.406962",
+    "fetched_at": "2027-01-01T13:33:19.767528",
     "observation_date": "2027-01-01",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 40 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
     "value": 0.4444963695611911
   },
   "I-D5-trends": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-01T12:40:56.576677",
+    "fetched_at": "2027-01-01T13:34:14.053377",
     "observation_date": "2027-01-01",
-    "source": "Google Trends trending RSS (geo=BE) — 4/10 trends stress-relevant, aandeel zoekvolume 0.64 (stress-trends: buschauffeur, cross baal 1 januari 2027, economie van rusland, gracht)",
-    "value": 0.641
+    "source": "Google Trends trending RSS (geo=BE) — 2/10 trends stress-relevant, aandeel zoekvolume 0.49 (stress-trends: brugge, buschauffeur)",
+    "value": 0.4889
   }
 }
