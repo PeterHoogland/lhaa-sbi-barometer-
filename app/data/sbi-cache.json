@@ -1,21 +1,21 @@
 {
   "I-D1-004": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T11:59:35.706750",
+    "fetched_at": "2027-01-02T17:28:18.137408",
     "observation_date": "2027-01-02",
     "source": "IRCELINE (Belgisch luchtmeetnet, Brussel: NO2/O3/PM10 tov WHO 2021)",
-    "value": 0.65
+    "value": 0.7094
   },
   "I-D1-009": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-02T11:59:38.716985",
+    "fetched_at": "2027-01-02T17:28:21.714109",
     "observation_date": "2027-01-01",
     "source": "VMM (Waterinfo.be) + SPW (hydrometrie.wallonie.be) — som dag-debiet Vesdre, Ourthe, Dijle, Demer (m³/s)",
     "value": 88.67
   },
   "I-D1-010": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T11:59:39.435289",
+    "fetched_at": "2027-01-02T17:28:22.174523",
     "observation_date": "2027-01-02",
     "source": "Open-Meteo Air Quality (CAMS-pollen, 5/5 soorten; som korrels/m³)",
     "value": 0.0
@@ -29,10 +29,10 @@
   },
   "I-D2-001-rt": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:09:48.114117",
+    "fetched_at": "2027-01-02T17:36:52.955874",
     "observation_date": "2027-01-02",
-    "source": "Verkeerscentrum DATEX II v3 — 2 files, 3.92 km totale filelengte (langste 3.24 km), snapshot 2027-01-02",
-    "value": 3.92
+    "source": "Verkeerscentrum DATEX II v3 — 3 files, 3.99 km totale filelengte (langste 3.0 km), snapshot 2027-01-02",
+    "value": 3.99
   },
   "I-D2-009": {
     "date": "2026-12-25",
@@ -43,28 +43,28 @@
   },
   "I-D2-009S": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:08:36.104293",
+    "fetched_at": "2027-01-02T17:35:59.154703",
     "observation_date": "2027-01-02",
-    "source": "iRail API (NMBS/SNCB-verstoringen, 2 ongepland)",
-    "value": 2.0
+    "source": "iRail API (NMBS/SNCB-verstoringen, 1 ongepland)",
+    "value": 1.0
   },
   "I-D2-delijn": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:09:51.384371",
+    "fetched_at": "2027-01-02T17:36:55.220276",
     "observation_date": "2027-01-02",
-    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 325 vertraagd (≥3min), 2036 service-alerts (Vlaanderen)",
-    "value": 325.0
+    "source": "De Lijn GTFS-RT v3 — 0 geannuleerd + 327 vertraagd (≥3min), 2036 service-alerts (Vlaanderen)",
+    "value": 327.0
   },
   "I-D2-stib": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:09:49.133161",
+    "fetched_at": "2027-01-02T17:36:53.618280",
     "observation_date": "2027-01-02",
-    "source": "STIB/MIVB TravellersInformation (Brussel, 242 actieve items; CC BY 4.0)",
-    "value": 242.0
+    "source": "STIB/MIVB TravellersInformation (Brussel, 248 actieve items; CC BY 4.0)",
+    "value": 248.0
   },
   "I-D3-001": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T11:59:42.702868",
+    "fetched_at": "2027-01-02T17:28:24.142259",
     "observation_date": "2026-11",
     "source": "Eurostat prc_hicp_minr (BE HICP yoy %, ECOICOP ver.2)",
     "value": 5.1
@@ -78,66 +78,66 @@
   },
   "I-D3-003": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:02:46.475698",
+    "fetched_at": "2027-01-02T17:32:01.737398",
     "observation_date": "2026-10",
     "source": "ECB LFSI werkloosheidsrate-delta (+0.00pp, ~0 werkzoekenden, proxy voor ontslagen)",
     "value": 0.0
   },
   "I-D3-003S": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:09:46.599371",
+    "fetched_at": "2027-01-02T17:36:51.491063",
     "observation_date": "2027-01-02",
-    "source": "Ontslag-radar: 4 artikels met collectief-ontslag-thema in 16 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
+    "source": "Ontslag-radar: 4 artikels met collectief-ontslag-thema in 18 BE-nieuwsbronnen; SECUNDAIR, trefwoord-detectie, niet in composiet",
     "value": 4.0
   },
   "I-D3-005": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:02:49.429528",
+    "fetched_at": "2027-01-02T17:32:10.129008",
     "observation_date": "2026-10",
     "source": "ECB LFSI (BE werkloosheidsrate, seizoens-gecorrigeerd)",
     "value": 6.6
   },
   "I-D3-006": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:02:55.095735",
+    "fetched_at": "2027-01-02T17:32:15.332939",
     "observation_date": "2026-10",
     "source": "ECB MIR (BE hypotheekrente, nieuwe contracten)",
     "value": 3.87
   },
   "I-D3-007": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:02:56.773528",
+    "fetched_at": "2027-01-02T17:32:17.125779",
     "observation_date": "2026-11",
     "source": "Eurostat ei_bsco_m (EC consumentenvertrouwen BE, saldo, seizoens-gecorrigeerd)",
     "value": -20.0
   },
   "I-D3-009": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:02:56.231570",
+    "fetched_at": "2027-01-02T17:32:16.746315",
     "observation_date": "2027-01-02",
     "source": "Elia Open Data ods001 (gemeten/forecast totale netbelasting)",
     "value": 1.0695688913052293
   },
   "I-D5-001": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:04:32.959498",
+    "fetched_at": "2027-01-02T17:33:57.841156",
     "observation_date": "2027-01-02",
-    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 966/1057 unieke artikels na dedup, 16 bronnen, poststratificatie): negativiteit jong +0.77 / midden +0.78 / ouder +0.82. Negatiefste headlines: «Live - Zeker twintig doden bij Israëlische aanvallen op Gaza · Iran meldt bijna 100 doden en bijna 400 gewonden bij luchtaanvallen van VS en Israël, ook in Irak zijn doden gevallen · Journalist Jon Lee Anderson: ‘Ik vrees dat Cuba afglijdt naar een burgeroorlog’»; emotie-profiel headlines (matches/100 woorden): woede 0.10 / angst 0.18 / verdriet 0.11 / walging 0.02 (dominant: angst)",
-    "value": 1.7112
+    "source": "GDELT DOC v2 timelinetone (gemiddelde nieuwstoon BE, sourcecountry:BE, 3d-venster); RSS-lexicon-controle (Pattern.nl 3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1, 986/1080 unieke artikels na dedup, 18 bronnen, poststratificatie): negativiteit jong +0.51 / midden +0.56 / ouder +0.62. Negatiefste headlines: «Live - Zeker twintig doden bij Israëlische aanvallen op Gaza · Journalist Jon Lee Anderson: ‘Ik vrees dat Cuba afglijdt naar een burgeroorlog’ · Dodentol na Israëlische aanvallen op Gazastrook loopt op tot minstens 18, tienduizenden betogen in Istanbul»; emotie-profiel headlines (matches/100 woorden): woede 0.10 / angst 0.20 / verdriet 0.10 / walging 0.02 (dominant: angst)",
+    "value": 1.7101
   },
   "I-D5-002": {
     "date": "2027-01-01",
-    "fetched_at": "2027-01-02T12:04:33.974344",
+    "fetched_at": "2027-01-02T17:33:58.415729",
     "observation_date": "2027-01-01",
     "source": "Wikipedia-pageviews (nl.wikipedia, 6 stress-artikels / totale NL-weergaven x1e6, agent=user, voortschrijdend 7d-gemiddelde)",
     "value": 23.125
   },
   "I-D5-003": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:07:49.262965",
+    "fetched_at": "2027-01-02T17:35:12.854449",
     "observation_date": "2027-01-02",
-    "source": "GDELT DOC v2 timelinevol — intensiteit zware negatieve gebeurtenissen (oorlog/geweld/ramp/terreur, sourcecountry:BE, 3d-venster); 22 RSS-kandidaten naar pending voor menselijke review",
-    "value": 0.1041
+    "source": "GDELT DOC v2 timelinevol — intensiteit zware negatieve gebeurtenissen (oorlog/geweld/ramp/terreur, sourcecountry:BE, 3d-venster); 27 RSS-kandidaten naar pending voor menselijke review",
+    "value": 0.102767
   },
   "I-D5-006S": {
     "date": "2026-11-17",
@@ -148,16 +148,16 @@
   },
   "I-D5-mastodon": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:08:37.732508",
+    "fetched_at": "2027-01-02T17:36:00.634570",
     "observation_date": "2027-01-02",
     "source": "Mastodon (mastodon.vlaanderen lokale timeline), 40 posts, NL valentie-lexicon (3233 woorden, pattern-nl-1.2+nieuws-overlay-1.1); SECUNDAIR, niet-representatief, niet in composiet",
     "value": 0.17819412497914772
   },
   "I-D5-trends": {
     "date": "2027-01-02",
-    "fetched_at": "2027-01-02T12:09:46.840636",
+    "fetched_at": "2027-01-02T17:36:51.724216",
     "observation_date": "2027-01-02",
-    "source": "Google Trends trending RSS (geo=BE) — 0/10 trends stress-relevant, aandeel zoekvolume 0.00 (stress-trends: geen)",
-    "value": 0.0
+    "source": "Google Trends trending RSS (geo=BE) — 1/10 trends stress-relevant, aandeel zoekvolume 0.04 (stress-trends: hoogstraten)",
+    "value": 0.0392
   }
 }

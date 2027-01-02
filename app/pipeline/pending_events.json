@@ -116134,5 +116134,77 @@
     "link": "https://www.tvoost.be/nieuws/wegen-en-verkeer-gaat-veiligheid-klaverblad-e17-in-sint-niklaas-onderzoeken-na-4-ongevallen-op-1-week-tijd-217041",
     "auto_detected": true,
     "review_status": "pending"
+  },
+  {
+    "date": "2027-01-02",
+    "magnitude": 1,
+    "title": "1 dode en 6 gewonden bij ongeval op E19 richting Antwerpen, ter hoogte van Mechelen-Noord",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2025/01/29/ddeb099c-866b-4ecc-848e-491b60b87171.jpg",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2027-01-02",
+    "magnitude": 1,
+    "title": "Illegale rave in Doische is afgelopen: 500-tal resterende feestvierders keren huiswaarts",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2027/01/01/437e2f54-6c34-401b-86bf-dc7eeac01419.jpg",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2027-01-02",
+    "magnitude": 1,
+    "title": "Verdachte (40) van moord in Deurne aangehouden: lichaam slachtoffer (35) in plastic ingepakt",
+    "source": "VRT NWS",
+    "link": "https://images.vrt.be/vrtnws_share/2027/01/02/76a5811b-6cfc-46b6-94d6-cf5619db6787.png",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2027-01-02",
+    "magnitude": 1,
+    "title": "Olie- en gasexport onder druk na nieuwe aanval op Iran",
+    "source": "Trends",
+    "link": "https://trends.knack.be/beleggen/beursnieuws/vs-en-israel-vallen-iran-weer-aan/",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2027-01-02",
+    "magnitude": 1,
+    "title": "Vrouw (60) overleden na botsing op E19 in Mechelen, zes andere personen naar ziekenhuis",
+    "source": "Het Nieuwsblad",
+    "link": "https://www.nieuwsblad.be/binnenland/vrouw-60-overleden-na-botsing-op-e19-in-mechelen-zes-andere-personen-naar-ziekenhuis/166970887.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2027-01-02",
+    "magnitude": 1,
+    "title": "Verdachte (40) aangehouden op verdenking van moord in Deurne: lichaam slachtoffer (35) ingepakt in plastic",
+    "source": "Gazet van Antwerpen",
+    "link": "https://www.gva.be/regio/antwerpen/regio-antwerpen/antwerpen/deurne/verdachte-40-aangehouden-op-verdenking-van-moord-in-deurne-lichaam-slachtoffer-35-ingepakt-in-plastic/166970686.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2027-01-02",
+    "magnitude": 1,
+    "title": "Vrouw (60) overleden na ongeval op E19 in Mechelen, zes personen overgebracht naar het ziekenhuis",
+    "source": "Gazet van Antwerpen",
+    "link": "https://www.gva.be/regio/antwerpen/rivierenland/mechelen/vrouw-60-overleden-na-ongeval-op-e19-in-mechelen-zes-personen-overgebracht-naar-het-ziekenhuis/166970778.html",
+    "auto_detected": true,
+    "review_status": "pending"
+  },
+  {
+    "date": "2027-01-02",
+    "magnitude": 1,
+    "title": "Wagen belandt in vangrail na aanrijding in de flank in Aalst",
+    "source": "TV Oost",
+    "link": "https://www.tvoost.be/nieuws/wagen-belandt-in-vangrail-na-aanrijding-in-de-flank-in-aalst-217144",
+    "auto_detected": true,
+    "review_status": "pending"
   }
 ]
